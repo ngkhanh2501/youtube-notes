@@ -1,0 +1,40 @@
+name: Fetch YouTube Videos
+
+on:
+  schedule:
+    # 6:55 AM GMT+7 (23:55 UTC daily)
+    - cron: "55 23 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install youtube-transcript-api
+        run: pip install --upgrade youtube-transcript-api
+
+      - name: Fetch new YouTube videos and transcripts
+        run: python scripts/fetch_youtube.py
+
+      - name: Commit and push pending_videos.json if changed
+        run: |
+          if git diff --quiet pending_videos.json; then
+            echo "No changes in pending_videos.json."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add pending_videos.json
+          git commit -m "chore: fetch pending youtube videos"
+          git push
