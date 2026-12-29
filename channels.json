@@ -4,5 +4,11 @@
     "slug": "grace-leung",
     "channel_id": "UCrB7UFnkosBjAhOg3a9NdWw",
     "enabled": true
+  },
+  {
+    "name": "Dũng Lại Lập Trình",
+    "slug": "dung-lai-lap-trinh",
+    "channel_id": "UCMYT8xymrm4VOP241b86MCQ",
+    "enabled": true
   }
 ]
