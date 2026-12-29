@@ -1,23 +1,25 @@
 ---
 name: youtube-summarizer
 description: >-
-  Đọc danh sách video mới từ pending_videos.json (do GitHub Actions tải sẵn RSS
-  và transcript), tóm tắt tối ưu token, lưu Markdown vào summaries/{slug}/,
-  cập nhật processed.json, xóa mục đã xử lý khỏi pending_videos.json và tự động
-  commit & push lên GitHub. Sử dụng skill này khi người dùng yêu cầu kiểm tra,
-  cập nhật hoặc tóm tắt video YouTube mới trong repository này.
+  Đọc danh sách video mới từ pending_videos.json (do GitHub Actions tải sẵn RSS,
+  description và transcript bằng youtube-transcript-api + yt-dlp fallback), tóm
+  tắt chi tiết theo từng phần có timestamp, lưu Markdown vào summaries/{slug}/,
+  cập nhật processed.json, dọn pending_videos.json và tự động commit & push lên
+  GitHub. Sử dụng skill này khi người dùng yêu cầu kiểm tra, cập nhật hoặc tóm
+  tắt video YouTube mới trong repository này.
 ---
 
-# YouTube Summarizer (Token-Optimized, GitHub Actions Bridge)
+# YouTube Summarizer (Detailed & Token-Optimized, GitHub Actions Bridge)
 
-Quy trình chuẩn để tóm tắt video YouTube mới và lưu trữ trên repository GitHub `ngkhanh2501/youtube-notes` với mức tiêu thụ token tối thiểu, **không kết nối mạng tới YouTube** từ sandbox Remote Agent.
+Quy trình chuẩn để tóm tắt chi tiết video YouTube mới và lưu trữ trên repository GitHub `ngkhanh2501/youtube-notes` với mức tiêu thụ token tối thiểu, **không kết nối mạng tới YouTube** từ sandbox Remote Agent.
 
 ## Nguyên tắc cốt lõi
 
-- **Không gọi mạng tới YouTube**: Toàn bộ việc quét RSS và tải transcript do GitHub Actions (`.github/workflows/fetch-youtube.yml` → `scripts/fetch_youtube.py`) đảm nhận trước đó và ghi sẵn vào `pending_videos.json`.
-- **Tiết kiệm tối đa token**: Dùng trực tiếp `transcript` có sẵn trong `pending_videos.json`, không in toàn bộ raw JSON dài ra hội thoại.
+- **Không gọi mạng tới YouTube**: Toàn bộ việc quét RSS, lấy `description` và tải `transcript` do GitHub Actions (`.github/workflows/fetch-youtube.yml` → `scripts/fetch_youtube.py`) đảm nhận trước đó và ghi sẵn vào `pending_videos.json`.
+- **Tiết kiệm tối đa token**: Dùng trực tiếp `transcript` và `description` có sẵn trong `pending_videos.json`, không in toàn bộ raw JSON dài ra hội thoại.
 - **Không xử lý trùng lặp**: Bỏ qua mọi `video_id` đã tồn tại trong `processed.json`.
 - **Dừng sớm (Fast Exit)**: Nếu `pending_videos.json` rỗng `[]`, dừng lập tức và không chạy thêm bước nào.
+- **Trung thực tuyệt đối**: Nếu `has_transcript: false`, tuyệt đối **không bịa** nội dung hay mốc thời gian không có thật.
 
 ---
 
@@ -38,17 +40,19 @@ Quy trình chuẩn để tóm tắt video YouTube mới và lưu trữ trên rep
 
 ## Bước 2: Đọc nội dung video từ dữ liệu có sẵn
 
-Với mỗi video chưa xử lý trong `pending_videos.json` (gồm `channel_name`, `slug`, `video_id`, `title`, `published`, `url`, `has_transcript`, `transcript`):
+Với mỗi video chưa xử lý trong `pending_videos.json` (gồm `channel_name`, `slug`, `video_id`, `title`, `published`, `url`, `description`, `has_transcript`, `transcript`):
 
 1. **Ưu tiên #1 — Transcript có sẵn (`has_transcript: true` và `transcript` không rỗng)**:
-   - Dùng ngay trường `transcript` đã được GitHub Actions tải sẵn kèm mốc thời gian `[HH:MM:SS]`.
+   - Dùng `transcript` (kèm mốc `[MM:SS]` / `[HH:MM:SS]`) kết hợp `description` (chứa chapters/timestamps, link công cụ) để viết bản tóm tắt chi tiết theo dòng chảy video.
 2. **Fallback — Khi `has_transcript: false` hoặc `transcript` rỗng**:
-   - Tóm tắt ngắn gọn dựa trên `title`, `channel_name`, `published`, `url` (và metadata sẵn có trong repo nếu có).
-   - Ghi chú rõ trong file Markdown: `> Nguồn tóm tắt: Metadata (video chưa có phụ đề/transcript)`.
+   - **Tuyệt đối KHÔNG bịa nội dung.**
+   - Bắt buộc ghi rõ cảnh báo ngay đầu file Markdown:
+     `> ⚠️ Cảnh báo: Video hiện chưa có transcript/phụ đề (`has_transcript: false`). Bản tóm tắt này chỉ dựa trên metadata và mô tả (description) của video.`
+   - Tận dụng tối đa trường `description` (đặc biệt là danh sách TIMESTAMPS / chapters, mô tả tổng quan, công cụ và tài nguyên được liệt kê) để dựng khung nội dung rõ ràng nhất có thể.
 
 ---
 
-## Bước 3: Đặt tên file & tạo ghi chú Markdown
+## Bước 3: Đặt tên file & tiêu chuẩn viết ghi chú Markdown chi tiết
 
 ### Quy tắc đường dẫn
 
@@ -63,7 +67,7 @@ summaries/{slug}/{YYYY-MM-DD}-{slug-tieu-de}.md
   - Thay mọi ký tự không phải `[a-z0-9]` bằng `-`, gộp nhiều dấu `-` liên tiếp thành một `-`, bỏ `-` ở đầu/cuối.
   - Giới hạn độ dài hợp lý (khoảng 60–80 ký tự, không cắt giữa từ nếu tránh được).
 
-### Cấu trúc bắt buộc của file Markdown
+### Cấu trúc bắt buộc (KHÔNG viết chung chung 3 dòng)
 
 ```markdown
 # {Tiêu đề video}
@@ -72,23 +76,32 @@ summaries/{slug}/{YYYY-MM-DD}-{slug-tieu-de}.md
 - **Ngày đăng**: {published}
 - **Link video gốc**: {url}
 
-## Tóm tắt nhanh
+> *(Nếu `has_transcript: false`, chèn dòng cảnh báo thiếu transcript ở đây)*
 
-- {Ý cốt lõi 1}
-- {Ý cốt lõi 2}
-- {Ý cốt lõi 3}
-- (Tổng cộng 3–5 gạch đầu dòng súc tích nhất)
+{Mở đầu: 1–2 câu nêu rõ video hướng dẫn hoặc giải quyết bài toán gì, kèm link video gốc và mốc thời gian tổng quan (nếu có trong transcript/description).}
 
-## Các ý quan trọng chi tiết
+## Nội dung chi tiết
 
-- **[HH:MM:SS] {Chủ đề / Luận điểm 1}**: {Diễn giải ngắn gọn, rõ ràng, sát nội dung}
-- **[HH:MM:SS] {Chủ đề / Luận điểm 2}**: {Diễn giải ngắn gọn, rõ ràng, sát nội dung}
-- *(Bỏ phần `[HH:MM:SS]` nếu video không có transcript)*
+### 1. {Tiêu đề phần / chủ đề 1 theo dòng chảy video}
+- **Công cụ / Khái niệm**: {Tên công cụ hoặc khái niệm được nhắc tên} `[MM:SS]`
+- **Quy trình / Chi tiết**: {Các bước thực hiện, ví dụ, con số cụ thể} `[MM:SS]`
+- **Mẹo thực chiến / Lưu ý**: {Kinh nghiệm, bẫy cần tránh, điểm quan trọng} `[MM:SS]`
 
-## Ghi chú / Ứng dụng thực tế
+### 2. {Tiêu đề phần / chủ đề 2}
+- ...
 
-- {Cách áp dụng cụ thể, checklist hành động, công cụ hoặc bài học rút ra}
+### 3. {Tiêu đề phần / chủ đề 3}
+- ...
+
+## Ứng dụng thực tế
+
+- {Gợi ý áp dụng trực tiếp 1 — hành động cụ thể có thể làm ngay}
+- {Gợi ý áp dụng trực tiếp 2 — gắn với công cụ / quy trình công việc}
+- {Gợi ý áp dụng trực tiếp 3 (nếu phù hợp)}
 ```
+
+- Khi có `transcript`: luôn giữ mốc thời gian `[MM:SS]` (hoặc `[HH:MM:SS]` nếu video dài ≥ 1 giờ).
+- Khi `has_transcript: false`: chỉ dùng mốc thời gian nếu có sẵn trong `description` (mục TIMESTAMPS/Chapters); không tự suy diễn thêm chi tiết ngoài `description` và `title`.
 
 ---
 
@@ -108,7 +121,7 @@ summaries/{slug}/{YYYY-MM-DD}-{slug-tieu-de}.md
    ```bash
    python3 -m json.tool channels.json > /dev/null && python3 -m json.tool processed.json > /dev/null && python3 -m json.tool pending_videos.json > /dev/null
    ```
-3. Commit và push lên nhánh chính (`main`):
+3. Commit và push lên nhánh chính (`main`) — **KHÔNG** chạy `gh auth setup-git` để giữ nguyên credential helper mặc định của Remote Agent:
    ```bash
    git add summaries/ processed.json pending_videos.json
    git commit -m "docs(summaries): add {N} new YouTube video summary(ies) ({YYYY-MM-DD})"

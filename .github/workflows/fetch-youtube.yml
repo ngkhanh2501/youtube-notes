@@ -21,8 +21,8 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Install youtube-transcript-api
-        run: pip install --upgrade youtube-transcript-api
+      - name: Install youtube-transcript-api and yt-dlp
+        run: pip install --upgrade youtube-transcript-api yt-dlp
 
       - name: Fetch new YouTube videos and transcripts
         run: python scripts/fetch_youtube.py
