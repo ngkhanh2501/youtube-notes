@@ -41,12 +41,17 @@ Quy trình chuẩn để kiểm tra, tóm tắt video YouTube mới và lưu tr�
 
 Xử lý từng video mới theo thứ tự ưu tiên sau:
 
-1. **Ưu tiên #1 — Transcript / Phụ đề (bắt buộc thử trước)**:
-   - Tải phụ đề có kèm mốc thời gian (`[HH:MM:SS]` hoặc chuyển giây sang `[HH:MM:SS]`) bằng công cụ cục bộ nhẹ (ví dụ: `youtube-transcript-api`, `yt-dlp --skip-download --write-subs --write-auto-subs --sub-format vtt/srt`, hoặc endpoint phụ đề khả dụng).
-   - Ưu tiên phụ đề thủ công (theo ngôn ngữ gốc của video / tiếng Anh / tiếng Việt), sau đó mới đến auto-generated captions.
-   - Làm sạch tag/dòng trùng lặp trước khi đọc để giảm tối đa số token đầu vào.
-2. **Fallback — Chỉ khi video KHÔNG có transcript**:
-   - Đọc metadata, tiêu đề, phần mô tả (`description`) và chapters (nếu có).
+1. **Kiểm tra thư viện `youtube-transcript-api`**:
+   - Trước khi lấy phụ đề, kiểm tra xem môi trường hiện tại đã cài `youtube-transcript-api` chưa:
+     ```bash
+     python3 -c "import youtube_transcript_api" 2>/dev/null || pip install youtube-transcript-api
+     ```
+2. **Ưu tiên #1 — Transcript / Phụ đề bằng `youtube-transcript-api` (bắt buộc thử trước)**:
+   - Dùng `youtube-transcript-api` để lấy phụ đề trực tiếp kèm mốc thời gian (chuyển `start` sang `[HH:MM:SS]`), giúp giảm tối đa lượng token và chạy nhanh.
+   - Ưu tiên phụ đề thủ công (ngôn ngữ gốc / tiếng Anh / tiếng Việt), sau đó mới đến auto-generated captions.
+   - Làm sạch dòng thừa/ký tự đặc biệt bằng script cục bộ trước khi đọc và tóm tắt (không in raw JSON/XML dài ra hội thoại).
+3. **Fallback — Chỉ khi video KHÔNG có phụ đề / transcript**:
+   - Chỉ khi `youtube-transcript-api` báo video không có phụ đề (hoặc không lấy được transcript), mới fallback sang đọc metadata, tiêu đề, phần mô tả (`description`) và chapters (nếu có).
    - Nếu vẫn thiếu thông tin cốt lõi và môi trường hỗ trợ, mới chuyển sang xử lý đa phương thức (audio/video).
    - Ghi chú ngắn trong file tóm tắt (ví dụ: `> Nguồn tóm tắt: Metadata/Mô tả (video chưa có transcript)`).
 
