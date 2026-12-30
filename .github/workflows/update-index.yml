@@ -1,0 +1,48 @@
+name: Update Summaries Index
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "summaries/**"
+      - "channels.json"
+      - "scripts/build_index.py"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-index-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build-index:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Rebuild index.json
+        run: python3 scripts/build_index.py
+
+      - name: Validate index.json
+        run: python3 -m json.tool index.json > /dev/null
+
+      - name: Commit and push index.json if changed
+        run: |
+          if git diff --quiet index.json; then
+            echo "No changes in index.json."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.json
+          git commit -m "chore(index): rebuild index.json [skip ci]"
+          git push

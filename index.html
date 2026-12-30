@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="googlebot" content="noindex, nofollow, noarchive">
+  <meta name="description" content="Kho lưu trữ và tra cứu bản tóm tắt video YouTube cá nhân.">
+  <title>YouTube Notes — Tóm tắt Video</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23dc2626'/%3E%3Cpath d='M13 10.5v11l9-5.5-9-5.5z' fill='%23fff'/%3E%3C/svg%3E">
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("yt-notes-theme");
+        var prefersDark = window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches;
+        if (saved === "dark" || (!saved && prefersDark)) {
+          document.documentElement.setAttribute("data-theme", "dark");
+        }
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./" class="brand" id="brand-home" aria-label="YouTube Notes">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+            <path d="M8 5.14v14l11-7-11-7z"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>YouTube Notes</strong>
+          <span class="brand-sub" id="header-stats">Đang tải...</span>
+        </span>
+      </a>
+
+      <button type="button" class="icon-btn" id="theme-toggle" aria-label="Chuyển chế độ sáng/tối" title="Chuyển chế độ sáng/tối">
+        <svg class="icon-sun" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <section class="controls" aria-label="Tìm kiếm và lọc bản tóm tắt">
+      <div class="search-row">
+        <div class="search-box">
+          <svg class="search-icon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <path d="m21 21-4.3-4.3"></path>
+          </svg>
+          <input
+            type="search"
+            id="search-input"
+            class="search-input"
+            placeholder="Tìm theo tiêu đề hoặc nội dung... (nhấn /)"
+            autocomplete="off"
+            spellcheck="false"
+            aria-label="Tìm kiếm bản tóm tắt"
+          >
+          <button type="button" id="search-clear" class="search-clear" aria-label="Xóa tìm kiếm" hidden>
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M18 6 6 18M6 6l12 12"></path>
+            </svg>
+          </button>
+        </div>
+
+        <label class="sort-wrap">
+          <span class="sr-only">Sắp xếp</span>
+          <select id="sort-select" class="sort-select" aria-label="Sắp xếp theo ngày đăng">
+            <option value="newest">Mới nhất</option>
+            <option value="oldest">Cũ nhất</option>
+          </select>
+        </label>
+      </div>
+
+      <div class="filter-row">
+        <div class="channel-pills" id="channel-filters" role="tablist" aria-label="Lọc theo kênh YouTube"></div>
+        <div class="result-meta" id="result-meta" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="cards-grid" class="cards-grid" aria-label="Danh sách bản tóm tắt video">
+      <!-- Cards rendered dynamically -->
+    </section>
+
+    <section id="empty-state" class="empty-state" hidden>
+      <div class="empty-icon" aria-hidden="true">
+        <svg viewBox="0 0 24 24" width="36" height="36" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="11" cy="11" r="8"></circle>
+          <path d="m21 21-4.3-4.3"></path>
+        </svg>
+      </div>
+      <h2 id="empty-title">Không tìm thấy bản tóm tắt phù hợp</h2>
+      <p id="empty-desc">Thử từ khóa khác hoặc chuyển bộ lọc kênh về "Tất cả".</p>
+      <button type="button" id="reset-filters-btn" class="btn btn-secondary">Đặt lại bộ lọc</button>
+    </section>
+  </main>
+
+  <!-- Reader Modal -->
+  <div id="reader-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="reader-title" hidden>
+    <div class="modal-backdrop" id="modal-backdrop"></div>
+    <div class="modal-panel">
+      <div class="modal-toolbar">
+        <button type="button" id="modal-close" class="btn btn-ghost btn-back" aria-label="Đóng bản tóm tắt">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m15 18-6-6 6-6"></path>
+          </svg>
+          <span>Quay lại</span>
+        </button>
+
+        <div class="modal-actions">
+          <button type="button" id="copy-md-btn" class="btn btn-ghost" title="Sao chép Markdown gốc">
+            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect width="14" height="14" x="8" y="8" rx="2" ry="2"></rect>
+              <path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"></path>
+            </svg>
+            <span id="copy-md-label">Chép MD</span>
+          </button>
+          <a id="reader-yt-link" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">
+            <span>YouTube</span>
+            <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7 7h10v10M7 17 17 7"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <article class="reader-scroll" id="reader-scroll">
+        <header class="reader-header">
+          <div class="reader-meta">
+            <span class="badge badge-channel" id="reader-channel"></span>
+            <time class="reader-date" id="reader-date"></time>
+          </div>
+          <h1 class="reader-title" id="reader-title"></h1>
+          <div class="reader-thumb-wrap" id="reader-thumb-wrap" hidden>
+            <a id="reader-thumb-link" href="#" target="_blank" rel="noopener noreferrer" aria-label="Mở video trên YouTube">
+              <img id="reader-thumb" alt="" loading="lazy">
+              <span class="play-badge" aria-hidden="true">
+                <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor">
+                  <path d="M8 5.14v14l11-7-11-7z"/>
+                </svg>
+              </span>
+            </a>
+          </div>
+        </header>
+
+        <div id="reader-content" class="markdown-body">
+          <div class="reader-loading">Đang tải nội dung tóm tắt...</div>
+        </div>
+      </article>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked@15.0.7/marked.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3.2.4/dist/purify.min.js"></script>
+  <script type="module" src="assets/app.js"></script>
+</body>
+</html>

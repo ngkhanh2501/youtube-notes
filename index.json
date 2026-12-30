@@ -1,0 +1,213 @@
+{
+  "generated_at": "2026-12-30T01:16:39Z",
+  "total": 15,
+  "channels": [
+    {
+      "name": "Grace Leung",
+      "slug": "grace-leung",
+      "count": 15
+    },
+    {
+      "name": "Dũng Lại Lập Trình",
+      "slug": "dung-lai-lap-trinh",
+      "count": 0
+    }
+  ],
+  "videos": [
+    {
+      "id": "grace-leung/2026-12-25-google-antigravity-just-built-me-an-ai-agent-team-for-work",
+      "video_id": "7biuovOF5b8",
+      "title": "Google Antigravity Just Built Me an AI Agent Team for Work",
+      "channel_name": "Grace Leung",
+      "slug": "grace-leung",
+      "published": "2026-12-25",
+      "url": "https://www.youtube.com/watch?v=7biuovOF5b8",
+      "summary_path": "summaries/grace-leung/2026-12-25-google-antigravity-just-built-me-an-ai-agent-team-for-work.md",
+      "excerpt": "Video hướng dẫn cách dùng các mô hình Gemini mới nhất bên trong Google Antigravity để xây dựng một đội ngũ AI Agent phục vụ công việc thực tế mà không cần viết code — từ một agent đơn lẻ, phối hợp nhiều agent…",
+      "has_transcript": false,
+      "search_text": "Google Antigravity Just Built Me an AI Agent Team for Work Kênh: Grace Leung Ngày đăng: 2026-12-25 Link video gốc: ⚠️ Cảnh báo: Video hiện chưa có transcript/phụ đề (hastranscript: false). Bản tóm tắt này chỉ dựa trên metadata và mô tả (description) của video. Video hướng dẫn cách dùng các mô hình Gemini mới nhất bên trong Google Antigravity để xây dựng một đội ngũ AI Agent phục vụ công việc thực tế mà không cần viết code — từ một agent đơn lẻ, phối hợp nhiều agent trên dự án thực (short clips, landing page, page reviews, lịch làm việc hằng tuần) cho tới chạy tự động hóa ([00:00]–[18:02], nguồn: Lưu ý từ mô tả: một số tính năng như Orchestrator mode và scheduled cloud automations yêu cầu gói trả phí (ví dụ: Google AI Pro). Nội dung chi tiết (theo khung TIMESTAMPS từ mô tả video) 1. Xây dựng AI Agents với các mô hình Gemini & lý do chọn Antigravity Build AI Agents with Gemini Models [00:00]: Mở đầu bài toán tự xây dựng AI Agent bằng các mô hình Gemini mới mà không cần lập trình. Why Antigravity and not Gemini app? [00:28]: So sánh/lý giải lý do nên dùng Google Antigravity thay vì chỉ dùng ứng dụng Gemini thông thường để dựng agent. 2. Làm quen không gian làm việc và cách chọn model The Agent Workspace [02:15]: Giới thiệu giao diện không gian làm việc (workspace) của agent trong Antigravity. How to Pick Gemini Models? [04:31]: Hướng dẫn lựa chọn mô hình Gemini phù hợp; mô tả cũng nhấn mạnh Claude và Gemini có thể làm việc cùng trong một đội. 3. Tác vụ thực tế đầu tiên & đóng gói quy trình thành Skills The First Real Task [05:24]: Triển khai tác vụ công việc thực tế đầu tiên với agent (mô tả liệt kê các ví dụ dự án: short clips, landing page, page reviews, weekly routine). Create Gemini Skills [07:29]: Tạo các Gemini Skills để tái sử dụng quy trình. 4. Mở rộng thành Custom Agent & hiểu các Agent Patterns When Skill Isn't Enough: Custom Agent [08:15]: Phân biệt thời điểm Skill không còn đủ và cần nâng cấp lên Custom Agent. Understanding Agent Patterns [10:21]: Tổng quan các mô hình/kiến trúc phối hợp agent (agent patterns) khi nhiều agent cùng làm việc. 5. Tự động hóa bằng Browser Agent, chạy độc lập & Remote Agents Use Browser Agent [14:33]: Cách sử dụng Browser Agent trong Antigravity. Let Your Agent Run on Its Own [16:02]: Cho phép agent tự vận hành độc lập. Antigravity Remote Agents [16:44]: Giới thiệu Antigravity Remote Agents (lưu ý: scheduled cloud automations cần gói trả phí như Google AI Pro). 6. Mẹo tiết kiệm token Tips to Save Token Usage [18:02]: Phần cuối video chia sẻ các mẹo tối ưu lượng token khi sử dụng agent. Tài nguyên được nhắc tới trong mô tả Google Antigravity Desktop App: Gemini Marketing Setup Kit: Video liên quan: Gemini Agent Is Your NEW Way to Work (Gemini Tasks): Finally Understand AI Agents & Skills: Playlist Google AI for Marketing: Ứng dụng thực tế Đối chiếu trực tiếp mô hình Skill → Custom Agent → Multi-Agent Pattern ([07:29]–[10:21]) với cấu trúc .agent/skills/ và quy trình tự động hóa hiện có trong repo youtube-notes. Khi cần xây luồng làm việc đa agent, cân nhắc phối hợp thế mạnh giữa Gemini và Claude thay vì giới hạn trong một mô hình duy nhất. Xem trực tiếp các mốc [16:44] (Remote Agents) và [18:02] (mẹo tiết kiệm token) nếu bạn đang chạy lịch tự động hằng ngày trên Remote Agent."
+    },
+    {
+      "id": "grace-leung/2026-12-18-i-finally-understand-why-claude-duet-exists-my-full-setup",
+      "video_id": "SXv12o3RJsc",
+      "title": "I Finally Understand Why Claude Duet Exists (My Full Setup)",
+      "channel_name": "Grace Leung",
+      "slug": "grace-leung",
+      "published": "2026-12-18",
+      "url": "https://www.youtube.com/watch?v=SXv12o3RJsc",
+      "summary_path": "summaries/grace-leung/2026-12-18-i-finally-understand-why-claude-duet-exists-my-full-setup.md",
+      "excerpt": "Chia sẻ lý do tồn tại của Claude Duet và toàn bộ cách tác giả thiết lập công cụ này. Làm rõ vai trò thực tế của Claude Duet trong quy trình làm việc cá nhân.",
+      "has_transcript": false,
+      "search_text": "I Finally Understand Why Claude Duet Exists (My Full Setup) Nguồn tóm tắt: Metadata (video chưa có phụ đề/transcript) Kênh: Grace Leung Ngày đăng: 2026-12-18 Link video gốc: Tóm tắt nhanh Chia sẻ lý do tồn tại của Claude Duet và toàn bộ cách tác giả thiết lập công cụ này. Làm rõ vai trò thực tế của Claude Duet trong quy trình làm việc cá nhân. Video chưa có phụ đề/transcript trong dữ liệu đầu vào nên bản ghi dựa trên metadata từ RSS. Các ý quan trọng chi tiết Chủ đề chính: Giải thích mục đích thiết kế và cách tận dụng Claude Duet. Cấu hình thực tế: Đề cập tới full setup của Grace Leung khi đưa Claude Duet vào sử dụng. Giới hạn dữ liệu: Không có transcript kèm theo để trích xuất các bước thiết lập cụ thể. Ghi chú / Ứng dụng thực tế Đánh giá xem quy trình làm việc hiện tại của bạn có phù hợp với mô hình của Claude Duet không trước khi áp dụng."
+    },
+    {
+      "id": "grace-leung/2026-12-15-gemini-agent-is-your-new-way-to-work-gemini-tasks",
+      "video_id": "Dr222Xcx1xM",
+      "title": "Gemini Agent Is Your NEW Way to Work (Gemini Tasks)",
+      "channel_name": "Grace Leung",
+      "slug": "grace-leung",
+      "published": "2026-12-15",
+      "url": "https://www.youtube.com/watch?v=Dr222Xcx1xM",
+      "summary_path": "summaries/grace-leung/2026-12-15-gemini-agent-is-your-new-way-to-work-gemini-tasks.md",
+      "excerpt": "Giới thiệu Gemini Agent (Gemini Tasks) như một cách làm việc mới cùng AI. Tập trung vào việc giao nhiệm vụ (tasks) cho agent thay vì chỉ hỏi đáp thủ công.",
+      "has_transcript": false,
+      "search_text": "Gemini Agent Is Your NEW Way to Work (Gemini Tasks) Nguồn tóm tắt: Metadata (video chưa có phụ đề/transcript) Kênh: Grace Leung Ngày đăng: 2026-12-15 Link video gốc: Tóm tắt nhanh Giới thiệu Gemini Agent (Gemini Tasks) như một cách làm việc mới cùng AI. Tập trung vào việc giao nhiệm vụ (tasks) cho agent thay vì chỉ hỏi đáp thủ công. Video chưa có phụ đề/transcript trong dữ liệu đầu vào nên bản ghi dựa trên metadata từ RSS. Các ý quan trọng chi tiết Chủ đề chính: Ứng dụng Gemini Agent và tính năng Gemini Tasks trong công việc hằng ngày. Hướng tiếp cận: Chuyển từ thao tác rời rạc sang giao tác vụ có cấu trúc cho AI. Giới hạn dữ liệu: Chưa có phụ đề nên chưa trích xuất được các ví dụ và demo cụ thể. Ghi chú / Ứng dụng thực tế Thử liệt kê 2–3 tác vụ lặp lại hằng tuần để kiểm chứng khả năng giao việc cho Gemini Tasks."
+    },
+    {
+      "id": "grace-leung/2026-12-04-give-me-11-minutes-you-ll-finally-understand-ai-agents-skills",
+      "video_id": "Pbn-i8GBU2E",
+      "title": "Give Me 11 Minutes, You'll Finally Understand AI Agents & Skills",
+      "channel_name": "Grace Leung",
+      "slug": "grace-leung",
+      "published": "2026-12-04",
+      "url": "https://www.youtube.com/watch?v=Pbn-i8GBU2E",
+      "summary_path": "summaries/grace-leung/2026-12-04-give-me-11-minutes-you-ll-finally-understand-ai-agents-skills.md",
+      "excerpt": "Giải thích nhanh trong 11 phút về mối quan hệ giữa AI Agents và Skills. Giúp người xem phân biệt rõ khi nào cần agent và khi nào nên đóng gói thành skill.",
+      "has_transcript": false,
+      "search_text": "Give Me 11 Minutes, You'll Finally Understand AI Agents & Skills Nguồn tóm tắt: Metadata (video chưa có phụ đề/transcript) Kênh: Grace Leung Ngày đăng: 2026-12-04 Link video gốc: Tóm tắt nhanh Giải thích nhanh trong 11 phút về mối quan hệ giữa AI Agents và Skills. Giúp người xem phân biệt rõ khi nào cần agent và khi nào nên đóng gói thành skill. Video chưa có phụ đề/transcript trong dữ liệu đầu vào nên bản ghi dựa trên metadata từ RSS. Các ý quan trọng chi tiết Chủ đề chính: Kiến thức nền tảng ngắn gọn về AI Agents & Skills. Giá trị cốt lõi: Hiểu cấu trúc đóng gói quy trình lặp lại thành skill có thể tái sử dụng. Giới hạn dữ liệu: Chưa có transcript nên chưa có ví dụ minh họa chi tiết theo mốc thời gian. Ghi chú / Ứng dụng thực tế Nên xem lại video nếu bạn muốn chuẩn hóa thêm các custom skill trong .agent/skills/."
+    },
+    {
+      "id": "grace-leung/2026-11-27-stop-wasting-money-on-more-ai-marketing-tools-do-this-instead",
+      "video_id": "KUD7SuzljCQ",
+      "title": "STOP Wasting Money on More AI Marketing Tools. Do THIS Instead",
+      "channel_name": "Grace Leung",
+      "slug": "grace-leung",
+      "published": "2026-11-27",
+      "url": "https://www.youtube.com/watch?v=KUD7SuzljCQ",
+      "summary_path": "summaries/grace-leung/2026-11-27-stop-wasting-money-on-more-ai-marketing-tools-do-this-instead.md",
+      "excerpt": "Cảnh báo việc lãng phí tiền mua quá nhiều công cụ AI marketing rời rạc. Đề xuất hướng tiếp cận thay thế hiệu quả và bền vững hơn.",
+      "has_transcript": false,
+      "search_text": "STOP Wasting Money on More AI Marketing Tools. Do THIS Instead Nguồn tóm tắt: Metadata (video chưa có phụ đề/transcript) Kênh: Grace Leung Ngày đăng: 2026-11-27 Link video gốc: Tóm tắt nhanh Cảnh báo việc lãng phí tiền mua quá nhiều công cụ AI marketing rời rạc. Đề xuất hướng tiếp cận thay thế hiệu quả và bền vững hơn. Video chưa có phụ đề/transcript trong dữ liệu đầu vào nên bản ghi dựa trên metadata từ RSS. Các ý quan trọng chi tiết Chủ đề chính: Tối ưu chi phí và công cụ AI trong marketing. Thông điệp: Thay vì chạy theo công cụ mới liên tục, cần tập trung vào hệ thống/cách triển khai thay thế. Giới hạn dữ liệu: Chưa có transcript để liệt kê cụ thể các công cụ hoặc framework được nhắc tới. Ghi chú / Ứng dụng thực tế Rà soát lại danh sách các gói đăng ký AI hiện tại và loại bỏ các công cụ trùng lặp chức năng."
+    },
+    {
+      "id": "grace-leung/2026-11-13-how-i-d-use-claude-if-i-started-today",
+      "video_id": "71w6Le62wk0",
+      "title": "How I'd Use Claude If I Started Today",
+      "channel_name": "Grace Leung",
+      "slug": "grace-leung",
+      "published": "2026-11-13",
+      "url": "https://www.youtube.com/watch?v=71w6Le62wk0",
+      "summary_path": "summaries/grace-leung/2026-11-13-how-i-d-use-claude-if-i-started-today.md",
+      "excerpt": "Chia sẻ cách Grace Leung sẽ bắt đầu sử dụng Claude nếu làm lại từ đầu ở thời điểm hiện tại. Hướng tới lộ trình tiếp cận thực tế, tránh lan man cho người mới.",
+      "has_transcript": false,
+      "search_text": "How I'd Use Claude If I Started Today Nguồn tóm tắt: Metadata (video chưa có phụ đề/transcript) Kênh: Grace Leung Ngày đăng: 2026-11-13 Link video gốc: Tóm tắt nhanh Chia sẻ cách Grace Leung sẽ bắt đầu sử dụng Claude nếu làm lại từ đầu ở thời điểm hiện tại. Hướng tới lộ trình tiếp cận thực tế, tránh lan man cho người mới. Video chưa có phụ đề/transcript trong dữ liệu đầu vào nên bản ghi dựa trên metadata từ RSS. Các ý quan trọng chi tiết Chủ đề chính: Lộ trình và phương pháp dùng Claude hiệu quả từ con số 0. Mục tiêu: Rút ngắn thời gian làm quen bằng kinh nghiệm thực chiến của tác giả. Giới hạn dữ liệu: Chưa có phụ đề nên chưa trích xuất được danh sách bước cụ thể. Ghi chú / Ứng dụng thực tế Hữu ích để xem khi muốn chuẩn hóa lại cách dùng Claude cho cá nhân hoặc đội nhóm."
+    },
+    {
+      "id": "grace-leung/2026-10-30-claude-code-build-your-first-ai-agent-in-20-minutes-100-no-coding",
+      "video_id": "F8jidmEkIeM",
+      "title": "Claude Code: Build Your First AI Agent in 20 Minutes (100% No Coding)",
+      "channel_name": "Grace Leung",
+      "slug": "grace-leung",
+      "published": "2026-10-30",
+      "url": "https://www.youtube.com/watch?v=F8jidmEkIeM",
+      "summary_path": "summaries/grace-leung/2026-10-30-claude-code-build-your-first-ai-agent-in-20-minutes-100-no-coding.md",
+      "excerpt": "Hướng dẫn xây dựng AI Agent đầu tiên bằng Claude Code trong khoảng 20 phút. Nhấn mạnh cách làm 100% không cần lập trình (no coding).",
+      "has_transcript": false,
+      "search_text": "Claude Code: Build Your First AI Agent in 20 Minutes (100% No Coding) Nguồn tóm tắt: Metadata (video chưa có phụ đề/transcript) Kênh: Grace Leung Ngày đăng: 2026-10-30 Link video gốc: Tóm tắt nhanh Hướng dẫn xây dựng AI Agent đầu tiên bằng Claude Code trong khoảng 20 phút. Nhấn mạnh cách làm 100% không cần lập trình (no coding). Video chưa có phụ đề/transcript trong dữ liệu đầu vào nên bản ghi dựa trên metadata từ RSS. Các ý quan trọng chi tiết Chủ đề chính: Thực hành tạo AI Agent nhanh với Claude Code cho người không chuyên code. Thời lượng tham chiếu: Khoảng 20 phút theo tiêu đề video. Giới hạn dữ liệu: Chưa có transcript nên chưa có danh sách lệnh hay prompt cụ thể. Ghi chú / Ứng dụng thực tế Có thể dùng làm tài liệu tham khảo nhanh nếu muốn hướng dẫn thành viên non-tech tự dựng agent."
+    },
+    {
+      "id": "grace-leung/2026-10-16-chatgpt-work-10-ai-agents-to-automate-your-work-right-now",
+      "video_id": "JWdvTUZoN0s",
+      "title": "ChatGPT Work: 10 AI Agents to Automate Your Work Right Now",
+      "channel_name": "Grace Leung",
+      "slug": "grace-leung",
+      "published": "2026-10-16",
+      "url": "https://www.youtube.com/watch?v=JWdvTUZoN0s",
+      "summary_path": "summaries/grace-leung/2026-10-16-chatgpt-work-10-ai-agents-to-automate-your-work-right-now.md",
+      "excerpt": "Tổng hợp 10 AI Agent trên ChatGPT Work để tự động hóa công việc ngay. Tập trung vào các ứng dụng tự động hóa thực tế có thể triển khai sớm.",
+      "has_transcript": false,
+      "search_text": "ChatGPT Work: 10 AI Agents to Automate Your Work Right Now Nguồn tóm tắt: Metadata (video chưa có phụ đề/transcript) Kênh: Grace Leung Ngày đăng: 2026-10-16 Link video gốc: Tóm tắt nhanh Tổng hợp 10 AI Agent trên ChatGPT Work để tự động hóa công việc ngay. Tập trung vào các ứng dụng tự động hóa thực tế có thể triển khai sớm. Video chưa có phụ đề/transcript trong dữ liệu đầu vào nên bản ghi dựa trên metadata từ RSS. Các ý quan trọng chi tiết Chủ đề chính: Danh sách 10 AI Agent ứng dụng trong môi trường ChatGPT Work. Trọng tâm: Tự động hóa các đầu việc thường nhật. Giới hạn dữ liệu: Chưa có transcript để liệt kê tên và chức năng chi tiết của từng agent. Ghi chú / Ứng dụng thực tế Xem video gốc khi cần chọn 1–2 ý tưởng agent phù hợp nhất với quy trình công việc của bạn."
+    },
+    {
+      "id": "grace-leung/2026-10-03-chatgpt-work-dot-build-your-ai-marketing-team-agents-skills",
+      "video_id": "BzS93V2zFTg",
+      "title": "ChatGPT Work + Dot: Build your AI Marketing Team (Agents + Skills)",
+      "channel_name": "Grace Leung",
+      "slug": "grace-leung",
+      "published": "2026-10-03",
+      "url": "https://www.youtube.com/watch?v=BzS93V2zFTg",
+      "summary_path": "summaries/grace-leung/2026-10-03-chatgpt-work-dot-build-your-ai-marketing-team-agents-skills.md",
+      "excerpt": "Hướng dẫn kết hợp ChatGPT Work và Dot để xây dựng đội ngũ AI Marketing. Tập trung vào kiến trúc kết hợp giữa Agents và Skills.",
+      "has_transcript": false,
+      "search_text": "ChatGPT Work + Dot: Build your AI Marketing Team (Agents + Skills) Nguồn tóm tắt: Metadata (video chưa có phụ đề/transcript) Kênh: Grace Leung Ngày đăng: 2026-10-03 Link video gốc: Tóm tắt nhanh Hướng dẫn kết hợp ChatGPT Work và Dot để xây dựng đội ngũ AI Marketing. Tập trung vào kiến trúc kết hợp giữa Agents và Skills. Video chưa có phụ đề/transcript trong dữ liệu đầu vào nên bản ghi dựa trên metadata từ RSS. Các ý quan trọng chi tiết Chủ đề chính: Xây dựng AI Marketing Team dựa trên ChatGPT Work + Dot. Cấu trúc hệ thống: Tách bạch vai trò của Agents và Skills để dễ mở rộng. Giới hạn dữ liệu: Chưa có phụ đề nên chưa trích xuất được cấu hình chi tiết. Ghi chú / Ứng dụng thực tế Tham khảo cách ghép Agents + Skills cho các quy trình marketing lặp đi lặp lại."
+    },
+    {
+      "id": "grace-leung/2026-09-29-googlepartner-upgrade-to-google-ai-pro-today-to-automate-your-workflow",
+      "video_id": "09-NEO0IUxg",
+      "title": "#GooglePartner Upgrade to Google AI Pro today to automate your workflow. @GoogleGemini @GoogleCanada",
+      "channel_name": "Grace Leung",
+      "slug": "grace-leung",
+      "published": "2026-09-29",
+      "url": "https://www.youtube.com/watch?v=09-NEO0IUxg",
+      "summary_path": "summaries/grace-leung/2026-09-29-googlepartner-upgrade-to-google-ai-pro-today-to-automate-your-workflow.md",
+      "excerpt": "Video ngắn/nội dung hợp tác (#GooglePartner) giới thiệu nâng cấp Google AI Pro để tự động hóa workflow. Nhắc tới @GoogleGemini và @GoogleCanada trong tiêu đề.",
+      "has_transcript": false,
+      "search_text": "#GooglePartner Upgrade to Google AI Pro today to automate your workflow. @GoogleGemini @GoogleCanada Nguồn tóm tắt: Metadata (video chưa có phụ đề/transcript) Kênh: Grace Leung Ngày đăng: 2026-09-29 Link video gốc: Tóm tắt nhanh Video ngắn/nội dung hợp tác (#GooglePartner) giới thiệu nâng cấp Google AI Pro để tự động hóa workflow. Nhắc tới @GoogleGemini và @GoogleCanada trong tiêu đề. Video chưa có phụ đề/transcript trong dữ liệu đầu vào nên bản ghi dựa trên metadata từ RSS. Các ý quan trọng chi tiết Chủ đề chính: Nội dung quảng bá/giới thiệu gói Google AI Pro cho tự động hóa công việc. Tính chất: Video hợp tác tài trợ (#GooglePartner). Giới hạn dữ liệu: Không có transcript kèm theo. Ghi chú / Ứng dụng thực tế Lưu ý đây là nội dung đối tác; nên cân nhắc nhu cầu thực tế trước khi nâng cấp gói trả phí."
+    },
+    {
+      "id": "grace-leung/2026-08-26-how-to-get-ai-to-recommend-your-brand-in-16-minutes-aeo-playbook",
+      "video_id": "L-X6HIrzrBI",
+      "title": "How to Get AI to Recommend Your Brand in 16 minutes | AEO Playbook",
+      "channel_name": "Grace Leung",
+      "slug": "grace-leung",
+      "published": "2026-08-26",
+      "url": "https://www.youtube.com/watch?v=L-X6HIrzrBI",
+      "summary_path": "summaries/grace-leung/2026-08-26-how-to-get-ai-to-recommend-your-brand-in-16-minutes-aeo-playbook.md",
+      "excerpt": "Chia sẻ AEO Playbook trong 16 phút về cách giúp AI đề xuất thương hiệu của bạn. Tập trung vào tối ưu hóa khả năng xuất hiện trên công cụ trả lời bằng AI (AEO).",
+      "has_transcript": false,
+      "search_text": "How to Get AI to Recommend Your Brand in 16 minutes | AEO Playbook Nguồn tóm tắt: Metadata (video chưa có phụ đề/transcript) Kênh: Grace Leung Ngày đăng: 2026-08-26 Link video gốc: Tóm tắt nhanh Chia sẻ AEO Playbook trong 16 phút về cách giúp AI đề xuất thương hiệu của bạn. Tập trung vào tối ưu hóa khả năng xuất hiện trên công cụ trả lời bằng AI (AEO). Video chưa có phụ đề/transcript trong dữ liệu đầu vào nên bản ghi dựa trên metadata từ RSS. Các ý quan trọng chi tiết Chủ đề chính: Answer Engine Optimization (AEO) để AI nhận diện và gợi ý thương hiệu. Định dạng: Cẩm nang (playbook) ngắn gọn khoảng 16 phút. Giới hạn dữ liệu: Chưa có phụ đề nên chưa trích xuất được các bước triển khai cụ thể. Ghi chú / Ứng dụng thực tế Đáng xem lại nếu bạn làm SEO/content marketing và muốn chuẩn bị nội dung cho AI search."
+    },
+    {
+      "id": "grace-leung/2026-07-31-master-claude-design-in-17-minutes-for-marketing",
+      "video_id": "aF57uCHuXgY",
+      "title": "Master Claude Design in 17 Minutes for Marketing",
+      "channel_name": "Grace Leung",
+      "slug": "grace-leung",
+      "published": "2026-07-31",
+      "url": "https://www.youtube.com/watch?v=aF57uCHuXgY",
+      "summary_path": "summaries/grace-leung/2026-07-31-master-claude-design-in-17-minutes-for-marketing.md",
+      "excerpt": "Hướng dẫn làm chủ Claude Design trong 17 phút phục vụ các tác vụ marketing. Tập trung vào ứng dụng thiết kế thực tế cho đội ngũ marketing.",
+      "has_transcript": false,
+      "search_text": "Master Claude Design in 17 Minutes for Marketing Nguồn tóm tắt: Metadata (video chưa có phụ đề/transcript) Kênh: Grace Leung Ngày đăng: 2026-07-31 Link video gốc: Tóm tắt nhanh Hướng dẫn làm chủ Claude Design trong 17 phút phục vụ các tác vụ marketing. Tập trung vào ứng dụng thiết kế thực tế cho đội ngũ marketing. Video chưa có phụ đề/transcript trong dữ liệu đầu vào nên bản ghi dựa trên metadata từ RSS. Các ý quan trọng chi tiết Chủ đề chính: Sử dụng Claude Design cho công việc marketing. Thời lượng tham chiếu: Khoảng 17 phút theo tiêu đề video. Giới hạn dữ liệu: Chưa có transcript nên chưa có ví dụ thiết kế và prompt cụ thể. Ghi chú / Ứng dụng thực tế Xem video gốc khi cần làm nhanh tài sản marketing mà không phụ thuộc hoàn toàn vào đội thiết kế."
+    },
+    {
+      "id": "grace-leung/2026-07-17-codex-claude-code-build-your-ai-marketing-system-that-works-on-any-ai",
+      "video_id": "cAeKDWa77xI",
+      "title": "Codex, Claude Code: Build Your AI Marketing System that Works on Any AI",
+      "channel_name": "Grace Leung",
+      "slug": "grace-leung",
+      "published": "2026-07-17",
+      "url": "https://www.youtube.com/watch?v=cAeKDWa77xI",
+      "summary_path": "summaries/grace-leung/2026-07-17-codex-claude-code-build-your-ai-marketing-system-that-works-on-any-ai.md",
+      "excerpt": "Hướng dẫn dùng Codex và Claude Code để xây hệ thống AI Marketing dùng được trên mọi nền tảng AI. Nhấn mạnh tính di động (portable) của hệ thống thay vì khóa chặt vào một công cụ duy nhất.",
+      "has_transcript": false,
+      "search_text": "Codex, Claude Code: Build Your AI Marketing System that Works on Any AI Nguồn tóm tắt: Metadata (video chưa có phụ đề/transcript) Kênh: Grace Leung Ngày đăng: 2026-07-17 Link video gốc: Tóm tắt nhanh Hướng dẫn dùng Codex và Claude Code để xây hệ thống AI Marketing dùng được trên mọi nền tảng AI. Nhấn mạnh tính di động (portable) của hệ thống thay vì khóa chặt vào một công cụ duy nhất. Video chưa có phụ đề/transcript trong dữ liệu đầu vào nên bản ghi dựa trên metadata từ RSS. Các ý quan trọng chi tiết Chủ đề chính: Xây dựng hệ thống AI Marketing đa nền tảng với Codex và Claude Code. Định hướng: Thiết kế quy trình/cấu trúc file có thể chuyển đổi linh hoạt giữa các mô hình AI. Giới hạn dữ liệu: Chưa có transcript nên chưa trích xuất được kiến trúc thư mục chi tiết. Ghi chú / Ứng dụng thực tế Tư duy lưu context/skill dưới dạng Markdown trong repo (giống repo này) giúp tái sử dụng giữa nhiều AI khác nhau."
+    },
+    {
+      "id": "grace-leung/2026-07-09-chatgpt-work-just-changed-how-you-do-marketing",
+      "video_id": "aRnVwkY4BJo",
+      "title": "ChatGPT Work Just Changed How You Do Marketing",
+      "channel_name": "Grace Leung",
+      "slug": "grace-leung",
+      "published": "2026-07-09",
+      "url": "https://www.youtube.com/watch?v=aRnVwkY4BJo",
+      "summary_path": "summaries/grace-leung/2026-07-09-chatgpt-work-just-changed-how-you-do-marketing.md",
+      "excerpt": "Đánh giá những thay đổi mới của ChatGPT Work đối với cách làm marketing. Nhấn mạnh tác động thực tiễn lên quy trình công việc marketing.",
+      "has_transcript": false,
+      "search_text": "ChatGPT Work Just Changed How You Do Marketing Nguồn tóm tắt: Metadata (video chưa có phụ đề/transcript) Kênh: Grace Leung Ngày đăng: 2026-07-09 Link video gốc: Tóm tắt nhanh Đánh giá những thay đổi mới của ChatGPT Work đối với cách làm marketing. Nhấn mạnh tác động thực tiễn lên quy trình công việc marketing. Video chưa có phụ đề/transcript trong dữ liệu đầu vào nên bản ghi dựa trên metadata từ RSS. Các ý quan trọng chi tiết Chủ đề chính: Các cập nhật/khả năng của ChatGPT Work và ứng dụng trong marketing. Giới hạn dữ liệu: Chưa có transcript nên chưa trích xuất được danh sách tính năng cụ thể. Ghi chú / Ứng dụng thực tế Xem video gốc nếu bạn đang dùng ChatGPT Work làm công cụ chính cho marketing."
+    },
+    {
+      "id": "grace-leung/2026-06-30-claude-new-al-marketing-agent-does-80-of-my-work-letaido-agent",
+      "video_id": "vXMSxajeL7M",
+      "title": "Claude + New Al Marketing Agent Does 80% of My Work (Letaido Agent)",
+      "channel_name": "Grace Leung",
+      "slug": "grace-leung",
+      "published": "2026-06-30",
+      "url": "https://www.youtube.com/watch?v=vXMSxajeL7M",
+      "summary_path": "summaries/grace-leung/2026-06-30-claude-new-al-marketing-agent-does-80-of-my-work-letaido-agent.md",
+      "excerpt": "Giới thiệu cách kết hợp Claude và Letaido Agent trong công việc marketing. Tiêu đề nêu bật khả năng tự động hóa phần lớn khối lượng công việc (80%).",
+      "has_transcript": false,
+      "search_text": "Claude + New Al Marketing Agent Does 80% of My Work (Letaido Agent) Nguồn tóm tắt: Metadata (video chưa có phụ đề/transcript) Kênh: Grace Leung Ngày đăng: 2026-06-30 Link video gốc: Tóm tắt nhanh Giới thiệu cách kết hợp Claude và Letaido Agent trong công việc marketing. Tiêu đề nêu bật khả năng tự động hóa phần lớn khối lượng công việc (80%). Video chưa có phụ đề/transcript trong dữ liệu đầu vào nên bản ghi dựa trên metadata từ RSS. Các ý quan trọng chi tiết Chủ đề chính: Phối hợp Claude với Letaido Agent để tự động hóa tác vụ AI marketing. Giới hạn dữ liệu: Chưa có transcript nên chưa thể xác minh chi tiết quy trình và tỷ lệ tự động hóa. Ghi chú / Ứng dụng thực tế Xem trực tiếp demo trong video để đánh giá mức độ phù hợp của Letaido Agent với nhu cầu của bạn."
+    }
+  ]
+}

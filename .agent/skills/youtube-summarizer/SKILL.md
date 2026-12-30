@@ -117,13 +117,14 @@ summaries/{slug}/{YYYY-MM-DD}-{slug-tieu-de}.md
      ```
    - Xóa các mục đã xử lý khỏi `pending_videos.json` (nếu đã xử lý hết thì ghi lại mảng rỗng `[]`).
    *(Lưu ý: Nếu video nào gặp lỗi khi tạo tóm tắt, KHÔNG thêm vào `processed.json` và giữ lại trong `pending_videos.json` để lần sau thử lại.)*
-2. Kiểm tra lại cú pháp JSON hợp lệ trước khi commit:
+2. Cập nhật `index.json` cho website tĩnh và kiểm tra cú pháp JSON hợp lệ trước khi commit:
    ```bash
-   python3 -m json.tool channels.json > /dev/null && python3 -m json.tool processed.json > /dev/null && python3 -m json.tool pending_videos.json > /dev/null
+   python3 scripts/build_index.py
+   python3 -m json.tool channels.json > /dev/null && python3 -m json.tool processed.json > /dev/null && python3 -m json.tool pending_videos.json > /dev/null && python3 -m json.tool index.json > /dev/null
    ```
 3. Commit và push lên nhánh chính (`main`) — **KHÔNG** chạy `gh auth setup-git` để giữ nguyên credential helper mặc định của Remote Agent:
    ```bash
-   git add summaries/ processed.json pending_videos.json
+   git add summaries/ processed.json pending_videos.json index.json
    git commit -m "docs(summaries): add {N} new YouTube video summary(ies) ({YYYY-MM-DD})"
    git push origin main
    ```
