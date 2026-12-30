@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T01:16:39Z",
-  "total": 15,
+  "generated_at": "2026-12-30T08:27:48Z",
+  "total": 30,
   "channels": [
     {
       "name": "Grace Leung",
@@ -10,10 +10,36 @@
     {
       "name": "Dũng Lại Lập Trình",
       "slug": "dung-lai-lap-trinh",
-      "count": 0
+      "count": 15
     }
   ],
   "videos": [
+    {
+      "id": "dung-lai-lap-trinh/2026-12-29-huong-dan-tao-ai-animation-voi-chatgpt-astra-6-3",
+      "video_id": "por_Q42Xa6s",
+      "title": "Hướng dẫn tạo AI Animation với ChatGPT Astra 6.3",
+      "channel_name": "Dũng Lại Lập Trình",
+      "slug": "dung-lai-lap-trinh",
+      "published": "2026-12-29",
+      "url": "https://www.youtube.com/watch?v=por_Q42Xa6s",
+      "summary_path": "summaries/dung-lai-lap-trinh/2026-12-29-huong-dan-tao-ai-animation-voi-chatgpt-astra-6-3.md",
+      "excerpt": "Video chia sẻ cách tạo video AI Animation có khả năng lan truyền (viral) nhưng vẫn tối ưu chi phí credit bằng cách kết hợp ChatGPT Astra 6.3, Google Nano Banana 3 và Blender chạy trên GPU thuê",
+      "has_transcript": false,
+      "search_text": "Hướng dẫn tạo AI Animation với ChatGPT Astra 6.3 Kênh: Dũng Lại Lập Trình Ngày đăng: 2026-12-29 Link video gốc: ⚠️ Cảnh báo: Video hiện chưa có transcript/phụ đề (hastranscript: false). Bản tóm tắt này chỉ dựa trên metadata và mô tả (description) của video. Video chia sẻ cách tạo video AI Animation có khả năng lan truyền (viral) nhưng vẫn tối ưu chi phí credit bằng cách kết hợp ChatGPT Astra 6.3, Google Nano Banana 3 và Blender chạy trên GPU thuê (nguồn: Nội dung chi tiết (theo mô tả video) 1. Bộ công cụ tạo AI Animation tiết kiệm credit ChatGPT Astra 6.3: Hỗ trợ lên ý tưởng/kịch bản hoặc điều phối quy trình tạo hoạt hình AI. Google Nano Banana 3: Công cụ tạo hình ảnh/tài nguyên trực quan trong chuỗi sản xuất animation. Blender trên GPU thuê: Kết hợp phần mềm 3D mã nguồn mở Blender cùng hạ tầng GPU thuê ngoài để render và tối ưu lượng credit phải trả cho các nền tảng AI video. Higgsfield: Được nhắc kèm trong phần mô tả ( với ưu đãi liên quan tới credit. 2. Lưu ý giới hạn dữ liệu Mô tả video ngắn gọn và chưa có transcript/timestamps chi tiết, nên chưa thể ghi lại từng thông số prompt hay cấu hình GPU cụ thể. Ứng dụng thực tế Nếu bạn làm nội dung hoạt hình AI dài tập, cân nhắc kết hợp công cụ tạo ảnh/AI với Blender trên GPU thuê thay vì render hoàn toàn bằng credit trả phí để giảm chi phí. Xem trực tiếp video gốc để theo dõi chi tiết workflow kết nối giữa ChatGPT Astra 6.3, Google Nano Banana 3 và Blender."
+    },
+    {
+      "id": "dung-lai-lap-trinh/2026-12-27-khac-biet-qua-lon-giua-2-model-manh-nhat-cua-chatgpt-va-claude",
+      "video_id": "9WUkpg6FXlA",
+      "title": "Khác Biệt Quá Lớn Giữa 2 Model Mạnh Nhất Của ChatGPT và Claude",
+      "channel_name": "Dũng Lại Lập Trình",
+      "slug": "dung-lai-lap-trinh",
+      "published": "2026-12-27",
+      "url": "https://www.youtube.com/watch?v=9WUkpg6FXlA",
+      "summary_path": "summaries/dung-lai-lap-trinh/2026-12-27-khac-biet-qua-lon-giua-2-model-manh-nhat-cua-chatgpt-va-claude.md",
+      "excerpt": "Video so sánh trực tiếp hai mô hình AI mạnh nhất của OpenAI và Anthropic — ChatGPT Astra 6.3 và Claude Opus 5.6 — trên cùng một quy trình tạo video AI quảng cáo",
+      "has_transcript": false,
+      "search_text": "Khác Biệt Quá Lớn Giữa 2 Model Mạnh Nhất Của ChatGPT và Claude Kênh: Dũng Lại Lập Trình Ngày đăng: 2026-12-27 Link video gốc: ⚠️ Cảnh báo: Video hiện chưa có transcript/phụ đề (hastranscript: false). Bản tóm tắt này chỉ dựa trên metadata và mô tả (description) của video. Video so sánh trực tiếp hai mô hình AI mạnh nhất của OpenAI và Anthropic — ChatGPT Astra 6.3 và Claude Opus 5.6 — trên cùng một quy trình tạo video AI quảng cáo (lên kịch bản, viết prompt và đạo diễn biên kịch, nguồn: Nội dung chi tiết (theo mô tả video) 1. Bài toán so sánh 2 mô hình Đối tượng so sánh: ChatGPT Astra 6.3 (OpenAI) vs Claude Opus 5.6 (Anthropic). Tiêu chí thử nghiệm: Chạy cùng một workflow sản xuất video quảng cáo AI để đối chiếu chất lượng lên kịch bản, viết prompt và vai trò đạo diễn biên kịch. 2. Quy trình 7 bước tạo video AI của Dũng 1. Lên ý tưởng và danh sách cảnh quay với Claude. 2. Dùng ảnh và giọng thật của chính tác giả làm dữ liệu tham chiếu (reference). 3. Tạo thử 3 cảnh 5 giây để kiểm tra độ giống gương mặt và giọng nói trước khi sản xuất dài. 4. Tạo 3 cảnh dài 30 giây bằng Muse Video 2. 5. Phân tích video đầu ra, chọn đoạn đạt chất lượng và loại bỏ đoạn lỗi. 6. Dựng phim, chỉnh màu, thêm hạt phim (film grain), nhạc nền và âm thanh. 7. Xem lại tổng thể và làm lại những cảnh chưa đủ chân thực. 3. Bộ công cụ & tài nguyên được nhắc tới Claude Opus 5.6: Lên kịch bản, viết prompt và hỗ trợ dựng phim. Muse Video 2 (trên Higgsfield): Tạo hình ảnh và giọng nói. ElevenLabs Music (trên Higgsfield): Tạo nhạc nền. FFmpeg: Cắt ghép, chỉnh màu và trộn âm thanh. Skill higgsfield-muse-director: Ứng dụng thực tế Áp dụng bước test ngắn 3 cảnh 5 giây với ảnh & giọng mẫu trước khi render cảnh dài 30 giây để tránh lãng phí credit. Kết hợp FFmpeg cho khâu hậu kỳ (cắt ghép, chỉnh màu, trộn âm thanh) để chuẩn hóa chất lượng đầu ra sau khi sinh video bằng AI. Tham khảo skill higgsfield-muse-director tại nếu muốn thử lại workflow tương tự."
+    },
     {
       "id": "grace-leung/2026-12-25-google-antigravity-just-built-me-an-ai-agent-team-for-work",
       "video_id": "7biuovOF5b8",
@@ -26,6 +52,32 @@
       "excerpt": "Video hướng dẫn cách dùng các mô hình Gemini mới nhất bên trong Google Antigravity để xây dựng một đội ngũ AI Agent phục vụ công việc thực tế mà không cần viết code — từ một agent đơn lẻ, phối hợp nhiều agent…",
       "has_transcript": false,
       "search_text": "Google Antigravity Just Built Me an AI Agent Team for Work Kênh: Grace Leung Ngày đăng: 2026-12-25 Link video gốc: ⚠️ Cảnh báo: Video hiện chưa có transcript/phụ đề (hastranscript: false). Bản tóm tắt này chỉ dựa trên metadata và mô tả (description) của video. Video hướng dẫn cách dùng các mô hình Gemini mới nhất bên trong Google Antigravity để xây dựng một đội ngũ AI Agent phục vụ công việc thực tế mà không cần viết code — từ một agent đơn lẻ, phối hợp nhiều agent trên dự án thực (short clips, landing page, page reviews, lịch làm việc hằng tuần) cho tới chạy tự động hóa ([00:00]–[18:02], nguồn: Lưu ý từ mô tả: một số tính năng như Orchestrator mode và scheduled cloud automations yêu cầu gói trả phí (ví dụ: Google AI Pro). Nội dung chi tiết (theo khung TIMESTAMPS từ mô tả video) 1. Xây dựng AI Agents với các mô hình Gemini & lý do chọn Antigravity Build AI Agents with Gemini Models [00:00]: Mở đầu bài toán tự xây dựng AI Agent bằng các mô hình Gemini mới mà không cần lập trình. Why Antigravity and not Gemini app? [00:28]: So sánh/lý giải lý do nên dùng Google Antigravity thay vì chỉ dùng ứng dụng Gemini thông thường để dựng agent. 2. Làm quen không gian làm việc và cách chọn model The Agent Workspace [02:15]: Giới thiệu giao diện không gian làm việc (workspace) của agent trong Antigravity. How to Pick Gemini Models? [04:31]: Hướng dẫn lựa chọn mô hình Gemini phù hợp; mô tả cũng nhấn mạnh Claude và Gemini có thể làm việc cùng trong một đội. 3. Tác vụ thực tế đầu tiên & đóng gói quy trình thành Skills The First Real Task [05:24]: Triển khai tác vụ công việc thực tế đầu tiên với agent (mô tả liệt kê các ví dụ dự án: short clips, landing page, page reviews, weekly routine). Create Gemini Skills [07:29]: Tạo các Gemini Skills để tái sử dụng quy trình. 4. Mở rộng thành Custom Agent & hiểu các Agent Patterns When Skill Isn't Enough: Custom Agent [08:15]: Phân biệt thời điểm Skill không còn đủ và cần nâng cấp lên Custom Agent. Understanding Agent Patterns [10:21]: Tổng quan các mô hình/kiến trúc phối hợp agent (agent patterns) khi nhiều agent cùng làm việc. 5. Tự động hóa bằng Browser Agent, chạy độc lập & Remote Agents Use Browser Agent [14:33]: Cách sử dụng Browser Agent trong Antigravity. Let Your Agent Run on Its Own [16:02]: Cho phép agent tự vận hành độc lập. Antigravity Remote Agents [16:44]: Giới thiệu Antigravity Remote Agents (lưu ý: scheduled cloud automations cần gói trả phí như Google AI Pro). 6. Mẹo tiết kiệm token Tips to Save Token Usage [18:02]: Phần cuối video chia sẻ các mẹo tối ưu lượng token khi sử dụng agent. Tài nguyên được nhắc tới trong mô tả Google Antigravity Desktop App: Gemini Marketing Setup Kit: Video liên quan: Gemini Agent Is Your NEW Way to Work (Gemini Tasks): Finally Understand AI Agents & Skills: Playlist Google AI for Marketing: Ứng dụng thực tế Đối chiếu trực tiếp mô hình Skill → Custom Agent → Multi-Agent Pattern ([07:29]–[10:21]) với cấu trúc .agent/skills/ và quy trình tự động hóa hiện có trong repo youtube-notes. Khi cần xây luồng làm việc đa agent, cân nhắc phối hợp thế mạnh giữa Gemini và Claude thay vì giới hạn trong một mô hình duy nhất. Xem trực tiếp các mốc [16:44] (Remote Agents) và [18:02] (mẹo tiết kiệm token) nếu bạn đang chạy lịch tự động hằng ngày trên Remote Agent."
+    },
+    {
+      "id": "dung-lai-lap-trinh/2026-12-25-khong-con-phan-biet-duoc-video-ai-nua-roi-claude-opus-5-6",
+      "video_id": "isGQntonX0I",
+      "title": "Không Còn Phân Biệt Được Video AI Nữa Rồi (Claude Opus 5.6)",
+      "channel_name": "Dũng Lại Lập Trình",
+      "slug": "dung-lai-lap-trinh",
+      "published": "2026-12-25",
+      "url": "https://www.youtube.com/watch?v=isGQntonX0I",
+      "summary_path": "summaries/dung-lai-lap-trinh/2026-12-25-khong-con-phan-biet-duoc-video-ai-nua-roi-claude-opus-5-6.md",
+      "excerpt": "Video hướng dẫn quy trình từ A đến Z để tạo một video quảng cáo AI dài 36 giây hoàn chỉnh mà không cần quay bất kỳ cảnh thật nào — chỉ cung cấp ảnh, giọng nói và ý tưởng rồi trao đổi với Claude Opus 5.6",
+      "has_transcript": false,
+      "search_text": "Không Còn Phân Biệt Được Video AI Nữa Rồi (Claude Opus 5.6) Kênh: Dũng Lại Lập Trình Ngày đăng: 2026-12-25 Link video gốc: ⚠️ Cảnh báo: Video hiện chưa có transcript/phụ đề (hastranscript: false). Bản tóm tắt này chỉ dựa trên metadata và mô tả (description) của video. Video hướng dẫn quy trình từ A đến Z để tạo một video quảng cáo AI dài 36 giây hoàn chỉnh mà không cần quay bất kỳ cảnh thật nào — chỉ cung cấp ảnh, giọng nói và ý tưởng rồi trao đổi với Claude Opus 5.6 (nguồn: Nội dung chi tiết (theo mô tả video) 1. Ý tưởng sản xuất video quảng cáo không cần quay Đầu vào: Ảnh thật, giọng nói mẫu và ý tưởng nội dung. Đầu ra: Video quảng cáo 36 giây được thực hiện hoàn toàn bằng AI thông qua việc chat và điều phối với Claude Opus 5.6 từ khâu kịch bản đến dựng bản hoàn chỉnh. 2. Quy trình 7 bước A–Z 1. Lên ý tưởng và danh sách cảnh quay cùng Claude. 2. Sử dụng ảnh và giọng thật làm tài liệu tham chiếu (reference). 3. Chạy thử 3 cảnh 5 giây để kiểm tra độ tự nhiên của gương mặt và giọng nói. 4. Sinh 3 cảnh dài 30 giây bằng Muse Video 2. 5. Rà soát video, lọc chọn đoạn tốt và loại bỏ đoạn bị lỗi. 6. Dựng phim, chỉnh màu, thêm hiệu ứng hạt phim, nhạc nền và âm thanh. 7. Xem lại bản dựng hoàn chỉnh và tạo lại các cảnh chưa đủ tự nhiên. 3. Công cụ & tài nguyên đi kèm Claude Opus 5.6: Viết kịch bản, prompt và hỗ trợ dựng phim. Muse Video 2 trên Higgsfield: Sinh hình ảnh và giọng nói. ElevenLabs Music trên Higgsfield: Tạo nhạc nền. FFmpeg: Cắt ghép, chỉnh màu, trộn âm thanh. Tài nguyên: Skill higgsfield-muse-director ( và chương trình Claude AI Training ( Ứng dụng thực tế Sử dụng chính ảnh và giọng nói của bạn làm reference khi làm video giới thiệu sản phẩm/khóa học ngắn để giữ nhận diện thương hiệu mà không cần setup trường quay. Thiết lập vòng lặp kiểm duyệt chất lượng (chọn lọc đoạn tốt → hậu kỳ bằng FFmpeg → làm lại cảnh lỗi) thay vì dùng nguyên bản thô AI xuất ra."
+    },
+    {
+      "id": "dung-lai-lap-trinh/2026-12-19-le-tot-nghiep-dai-hoc-uc-day-cam-xuc",
+      "video_id": "VBMSMDQ1Ib0",
+      "title": "Lễ tốt nghiệp đại học Úc đầy cảm xúc",
+      "channel_name": "Dũng Lại Lập Trình",
+      "slug": "dung-lai-lap-trinh",
+      "published": "2026-12-19",
+      "url": "https://www.youtube.com/watch?v=VBMSMDQ1Ib0",
+      "summary_path": "summaries/dung-lai-lap-trinh/2026-12-19-le-tot-nghiep-dai-hoc-uc-day-cam-xuc.md",
+      "excerpt": "Video ngắn/vlog ghi lại khoảnh khắc lễ tốt nghiệp đại học tại Úc đầy cảm xúc",
+      "has_transcript": false,
+      "search_text": "Lễ tốt nghiệp đại học Úc đầy cảm xúc Kênh: Dũng Lại Lập Trình Ngày đăng: 2026-12-19 Link video gốc: ⚠️ Cảnh báo: Video hiện chưa có transcript/phụ đề (hastranscript: false). Bản tóm tắt này chỉ dựa trên metadata và mô tả (description) của video. Video ngắn/vlog ghi lại khoảnh khắc lễ tốt nghiệp đại học tại Úc đầy cảm xúc (nguồn: Nội dung chi tiết (theo metadata) 1. Thông tin ghi nhận được Chủ đề: Trải nghiệm và không khí buổi lễ tốt nghiệp đại học tại Úc. Giới hạn dữ liệu: Video không có mô tả (description) và chưa có transcript, nên chưa thể tóm tắt các chi tiết lời kể hoặc mốc thời gian bên trong. Ứng dụng thực tế Mở trực tiếp video gốc trên YouTube để xem trọn vẹn không khí và chia sẻ cảm xúc trong buổi lễ tốt nghiệp."
     },
     {
       "id": "grace-leung/2026-12-18-i-finally-understand-why-claude-duet-exists-my-full-setup",
@@ -80,6 +132,19 @@
       "search_text": "STOP Wasting Money on More AI Marketing Tools. Do THIS Instead Nguồn tóm tắt: Metadata (video chưa có phụ đề/transcript) Kênh: Grace Leung Ngày đăng: 2026-11-27 Link video gốc: Tóm tắt nhanh Cảnh báo việc lãng phí tiền mua quá nhiều công cụ AI marketing rời rạc. Đề xuất hướng tiếp cận thay thế hiệu quả và bền vững hơn. Video chưa có phụ đề/transcript trong dữ liệu đầu vào nên bản ghi dựa trên metadata từ RSS. Các ý quan trọng chi tiết Chủ đề chính: Tối ưu chi phí và công cụ AI trong marketing. Thông điệp: Thay vì chạy theo công cụ mới liên tục, cần tập trung vào hệ thống/cách triển khai thay thế. Giới hạn dữ liệu: Chưa có transcript để liệt kê cụ thể các công cụ hoặc framework được nhắc tới. Ghi chú / Ứng dụng thực tế Rà soát lại danh sách các gói đăng ký AI hiện tại và loại bỏ các công cụ trùng lặp chức năng."
     },
     {
+      "id": "dung-lai-lap-trinh/2026-11-14-claude-mcp-da-qua-manh-trong-chinh-sua-video-va-tao-ai-video",
+      "video_id": "VFn_p_wfuBM",
+      "title": "Claude MCP Đã Quá Mạnh Trong Chỉnh Sửa Video Và Tạo AI Video",
+      "channel_name": "Dũng Lại Lập Trình",
+      "slug": "dung-lai-lap-trinh",
+      "published": "2026-11-14",
+      "url": "https://www.youtube.com/watch?v=VFn_p_wfuBM",
+      "summary_path": "summaries/dung-lai-lap-trinh/2026-11-14-claude-mcp-da-qua-manh-trong-chinh-sua-video-va-tao-ai-video.md",
+      "excerpt": "Video giới thiệu 7 cách tạo và chỉnh sửa video bằng AI giúp tiết kiệm thời gian bằng cách kết hợp Claude MCP, phần mềm dựng phim DaVinci Resolve và nền tảng all-in-one Higgsfield",
+      "has_transcript": false,
+      "search_text": "Claude MCP Đã Quá Mạnh Trong Chỉnh Sửa Video Và Tạo AI Video Kênh: Dũng Lại Lập Trình Ngày đăng: 2026-11-14 Link video gốc: ⚠️ Cảnh báo: Video hiện chưa có transcript/phụ đề (hastranscript: false). Bản tóm tắt này chỉ dựa trên metadata và mô tả (description) của video. Video giới thiệu 7 cách tạo và chỉnh sửa video bằng AI giúp tiết kiệm thời gian bằng cách kết hợp Claude MCP, phần mềm dựng phim DaVinci Resolve và nền tảng all-in-one Higgsfield ([00:00]–[06:56], nguồn: Nội dung chi tiết (theo khung TIMESTAMPS từ mô tả video) 1. Mở đầu & tự động chỉnh sửa video bằng Claude MCP Intro [00:00]: Giới thiệu workflow kết hợp Claude MCP với Higgsfield và công cụ dựng phim để hoàn thiện cả một video. Tự Edit bằng Claude với DaVinci Resolve [00:23]: Dùng Claude MCP điều khiển và tự động hóa thao tác chỉnh sửa video trực tiếp trên DaVinci Resolve. 2. Tạo hình ảnh chuyển động, B-roll & Timelapse Tạo Motion Graphics với Cinema Studio 4.0 [01:26]: Ứng dụng Cinema Studio 4.0 tạo đồ họa chuyển động (motion graphics). Tạo B-roll và góc camera angles [03:44]: Sinh các cảnh quay phụ (B-roll) và thay đổi góc máy linh hoạt bằng AI. Tạo cảnh Timelapse [04:19]: Tạo hiệu ứng tua nhanh thời gian (timelapse). 3. Tối ưu định dạng dọc, Lipsync & hệ sinh thái Higgsfield Tạo video dọc từ video ngang với Higgsfield Reframe [05:19]: Chuyển đổi khung hình ngang sang dọc phục vụ Shorts/Reels/TikTok bằng Higgsfield Reframe. Ghép audio với video qua Lipsync [05:44]: Đồng bộ khẩu hình nhân vật với âm thanh bằng tính năng Lipsync. Outro [06:56]: Tổng kết trải nghiệm. Hệ sinh thái công cụ được nhắc trong Higgsfield: Seedance 2.0, Kling 3.0, GPT Image 2, Nano Banana Pro, Cinema Studio 3.5 / 4.0 và Soul 2.0 — tập trung trên cùng một nền tảng và điều khiển qua Claude để tiết kiệm thời gian. Ứng dụng thực tế Khám phá tích hợp Claude MCP + DaVinci Resolve ([00:23]) để tự động hóa các tác vụ dựng phim lặp đi lặp lại. Dùng Higgsfield Reframe ([05:19]) khi cần tái sử dụng video ngang thành clip dọc cho mạng xã hội mà không phải căn khung thủ công. Tận dụng tính năng tạo B-roll ([03:44]) và Motion Graphics ([01:26]) để tăng độ sinh động cho video giải thích kỹ thuật."
+    },
+    {
       "id": "grace-leung/2026-11-13-how-i-d-use-claude-if-i-started-today",
       "video_id": "71w6Le62wk0",
       "title": "How I'd Use Claude If I Started Today",
@@ -91,6 +156,45 @@
       "excerpt": "Chia sẻ cách Grace Leung sẽ bắt đầu sử dụng Claude nếu làm lại từ đầu ở thời điểm hiện tại. Hướng tới lộ trình tiếp cận thực tế, tránh lan man cho người mới.",
       "has_transcript": false,
       "search_text": "How I'd Use Claude If I Started Today Nguồn tóm tắt: Metadata (video chưa có phụ đề/transcript) Kênh: Grace Leung Ngày đăng: 2026-11-13 Link video gốc: Tóm tắt nhanh Chia sẻ cách Grace Leung sẽ bắt đầu sử dụng Claude nếu làm lại từ đầu ở thời điểm hiện tại. Hướng tới lộ trình tiếp cận thực tế, tránh lan man cho người mới. Video chưa có phụ đề/transcript trong dữ liệu đầu vào nên bản ghi dựa trên metadata từ RSS. Các ý quan trọng chi tiết Chủ đề chính: Lộ trình và phương pháp dùng Claude hiệu quả từ con số 0. Mục tiêu: Rút ngắn thời gian làm quen bằng kinh nghiệm thực chiến của tác giả. Giới hạn dữ liệu: Chưa có phụ đề nên chưa trích xuất được danh sách bước cụ thể. Ghi chú / Ứng dụng thực tế Hữu ích để xem khi muốn chuẩn hóa lại cách dùng Claude cho cá nhân hoặc đội nhóm."
+    },
+    {
+      "id": "dung-lai-lap-trinh/2026-11-12-ai-bay-gio-ho-tro-giao-vien-qua-nhieu",
+      "video_id": "BFjdBdUh7xc",
+      "title": "AI bây giờ hỗ trợ giáo viên quá nhiều",
+      "channel_name": "Dũng Lại Lập Trình",
+      "slug": "dung-lai-lap-trinh",
+      "published": "2026-11-12",
+      "url": "https://www.youtube.com/watch?v=BFjdBdUh7xc",
+      "summary_path": "summaries/dung-lai-lap-trinh/2026-11-12-ai-bay-gio-ho-tro-giao-vien-qua-nhieu.md",
+      "excerpt": "Video chia sẻ góc nhìn thực tế về việc các công cụ AI hiện nay đang hỗ trợ rất nhiều cho công việc giảng dạy của giáo viên",
+      "has_transcript": false,
+      "search_text": "AI bây giờ hỗ trợ giáo viên quá nhiều Kênh: Dũng Lại Lập Trình Ngày đăng: 2026-11-12 Link video gốc: ⚠️ Cảnh báo: Video hiện chưa có transcript/phụ đề (hastranscript: false). Bản tóm tắt này chỉ dựa trên metadata và mô tả (description) của video. Video chia sẻ góc nhìn thực tế về việc các công cụ AI hiện nay đang hỗ trợ rất nhiều cho công việc giảng dạy của giáo viên (nguồn: Nội dung chi tiết (theo metadata) 1. Thông tin ghi nhận được Chủ đề chính: Vai trò hỗ trợ của AI đối với giáo viên trong công việc giảng dạy hằng ngày. Giới hạn dữ liệu: Video chưa có mô tả (description) và chưa có transcript nên chưa thể liệt kê cụ thể các công cụ hay ví dụ minh họa trong video. Ứng dụng thực tế Xem trực tiếp video gốc để nắm các tình huống thực tế mà tác giả đang dùng AI hỗ trợ giảng dạy."
+    },
+    {
+      "id": "dung-lai-lap-trinh/2026-11-11-bai-giang-lien-ket-giua-tin-hoc-va-toan-hoc-tren-truong",
+      "video_id": "_0k1EYKJzX8",
+      "title": "Bài giảng liên kết giữa tin học và toán học trên trường",
+      "channel_name": "Dũng Lại Lập Trình",
+      "slug": "dung-lai-lap-trinh",
+      "published": "2026-11-11",
+      "url": "https://www.youtube.com/watch?v=_0k1EYKJzX8",
+      "summary_path": "summaries/dung-lai-lap-trinh/2026-11-11-bai-giang-lien-ket-giua-tin-hoc-va-toan-hoc-tren-truong.md",
+      "excerpt": "Video chia sẻ về cách thiết kế bài giảng kết nối kiến thức giữa môn Tin học và môn Toán học trong môi trường học đường",
+      "has_transcript": false,
+      "search_text": "Bài giảng liên kết giữa tin học và toán học trên trường Kênh: Dũng Lại Lập Trình Ngày đăng: 2026-11-11 Link video gốc: ⚠️ Cảnh báo: Video hiện chưa có transcript/phụ đề (hastranscript: false). Bản tóm tắt này chỉ dựa trên metadata và mô tả (description) của video. Video chia sẻ về cách thiết kế bài giảng kết nối kiến thức giữa môn Tin học và môn Toán học trong môi trường học đường (nguồn: Nội dung chi tiết (theo metadata) 1. Thông tin ghi nhận được Chủ đề chính: Liên kết liên môn giữa Tin học và Toán học khi giảng dạy trên trường. Giới hạn dữ liệu: Video chưa có mô tả (description) và chưa có transcript nên chưa thể ghi lại nội dung bài toán hay ví dụ cụ thể. Ứng dụng thực tế Mở trực tiếp video trên YouTube nếu bạn là giáo viên hoặc phụ huynh muốn tham khảo cách gắn tư duy lập trình với bài học Toán trên lớp."
+    },
+    {
+      "id": "dung-lai-lap-trinh/2026-10-31-huong-dan-cai-hermes-agent-tro-ly-ai-ca-nhan-chay-24-7-tren-vps",
+      "video_id": "LfajepQtTrc",
+      "title": "Hướng Dẫn Cài Hermes Agent: Trợ lý AI Cá Nhân Chạy 24/7 Trên VPS",
+      "channel_name": "Dũng Lại Lập Trình",
+      "slug": "dung-lai-lap-trinh",
+      "published": "2026-10-31",
+      "url": "https://www.youtube.com/watch?v=LfajepQtTrc",
+      "summary_path": "summaries/dung-lai-lap-trinh/2026-10-31-huong-dan-cai-hermes-agent-tro-ly-ai-ca-nhan-chay-24-7-tren-vps.md",
+      "excerpt": "Video hướng dẫn từng bước (không cần biết lập trình) cách dựng Hermes Agent chạy 24/7 trên VPS Hostinger để mỗi sáng lúc 7 giờ tự động theo dõi 10 kênh AI trên YouTube, tóm tắt ý chính bằng tiếng Việt và gửi…",
+      "has_transcript": false,
+      "search_text": "Hướng Dẫn Cài Hermes Agent: Trợ lý AI Cá Nhân Chạy 24/7 Trên VPS Kênh: Dũng Lại Lập Trình Ngày đăng: 2026-10-31 Link video gốc: ⚠️ Cảnh báo: Video hiện chưa có transcript/phụ đề (hastranscript: false). Bản tóm tắt này chỉ dựa trên metadata và mô tả (description) của video. Video hướng dẫn từng bước (không cần biết lập trình) cách dựng Hermes Agent chạy 24/7 trên VPS Hostinger để mỗi sáng lúc 7 giờ tự động theo dõi 10 kênh AI trên YouTube, tóm tắt ý chính bằng tiếng Việt và gửi thẳng vào Telegram ([00:00]–[13:35], nguồn: Nội dung chi tiết (theo khung TIMESTAMPS từ mô tả video) 1. Bài toán & giới thiệu Hermes Agent Ý tưởng dùng AI agent tự động hóa [00:00]: Giải quyết vấn đề theo dõi quá nhiều kênh AI (10 kênh) không kịp xem hết bằng cách giao cho AI Agent tự động tóm tắt lúc 7h sáng hằng ngày. Hermes Agent là gì & sự khác biệt [00:45]: Giới thiệu bản chất của Hermes Agent và điểm khác biệt so với cách dùng chatbot thông thường. 2. Thuê VPS & triển khai Hermes Agent Bước 1: Thuê VPS chạy 24/7 (Hostinger) [02:43]: Hướng dẫn thuê gói VPS KVM 2 trên Hostinger (có chính sách hoàn tiền 30 ngày). Bước 2: Triển khai Hermes Agent [05:16]: Triển khai nhanh bằng template Hermes Agent cài sẵn chỉ với một cú nhấp chuột. Cấu hình Gemini API Key [06:05]: Kết nối mô hình Gemini thông qua API Key. 3. Kết nối Telegram, kỹ năng đọc YouTube & lập lịch tự động Bước 3: Kết nối Telegram [07:41]: Nối agent với Telegram để nhận bản tóm tắt trực tiếp trên điện thoại. Dạy agent kỹ năng đọc video YouTube [10:06]: Hướng dẫn trang bị kỹ năng (skill) xử lý video YouTube cho agent. Lấy dữ liệu video từ YouTube [11:50]: Cách agent thu thập dữ liệu video mới từ các kênh theo dõi. Lên lịch tự động - Cron Job [12:39]: Cài đặt Cron Job để agent tự động chạy đều đặn mỗi sáng. Tổng kết [13:35]: Tác giả nhấn mạnh lưu ý quan trọng: bản tóm tắt không thay thế video — hãy dùng nó để lọc ra video đáng xem rồi xem kỹ. Tài nguyên được nhắc tới trong mô tả VPS Hostinger: (mã giảm giá trong mô tả: DUNG10) Ứng dụng thực tế So sánh trực tiếp mô hình Hermes Agent trên VPS + Cron Job + Telegram ([02:43]–[12:39]) với hệ thống youtube-notes hiện tại (GitHub Actions + Cloudflare Pages) để chọn điểm mạnh phù hợp nhu cầu cá nhân. Áp dụng tư duy dùng bản tóm tắt như một bộ lọc ưu tiên ([13:35]): đọc nhanh tóm tắt buổi sáng để chọn đúng 1–2 video chất lượng nhất xem chi tiết."
     },
     {
       "id": "grace-leung/2026-10-30-claude-code-build-your-first-ai-agent-in-20-minutes-100-no-coding",
@@ -106,6 +210,32 @@
       "search_text": "Claude Code: Build Your First AI Agent in 20 Minutes (100% No Coding) Nguồn tóm tắt: Metadata (video chưa có phụ đề/transcript) Kênh: Grace Leung Ngày đăng: 2026-10-30 Link video gốc: Tóm tắt nhanh Hướng dẫn xây dựng AI Agent đầu tiên bằng Claude Code trong khoảng 20 phút. Nhấn mạnh cách làm 100% không cần lập trình (no coding). Video chưa có phụ đề/transcript trong dữ liệu đầu vào nên bản ghi dựa trên metadata từ RSS. Các ý quan trọng chi tiết Chủ đề chính: Thực hành tạo AI Agent nhanh với Claude Code cho người không chuyên code. Thời lượng tham chiếu: Khoảng 20 phút theo tiêu đề video. Giới hạn dữ liệu: Chưa có transcript nên chưa có danh sách lệnh hay prompt cụ thể. Ghi chú / Ứng dụng thực tế Có thể dùng làm tài liệu tham khảo nhanh nếu muốn hướng dẫn thành viên non-tech tự dựng agent."
     },
     {
+      "id": "dung-lai-lap-trinh/2026-10-27-tiet-kiem-hang-gio-hoi-dap-moi-tuan-nho-ai-agent-tren-telegram",
+      "video_id": "SPrqFBQDmqE",
+      "title": "Tiết Kiệm Hàng Giờ Hỏi Đáp Mỗi Tuần Nhờ AI Agent trên Telegram",
+      "channel_name": "Dũng Lại Lập Trình",
+      "slug": "dung-lai-lap-trinh",
+      "published": "2026-10-27",
+      "url": "https://www.youtube.com/watch?v=SPrqFBQDmqE",
+      "summary_path": "summaries/dung-lai-lap-trinh/2026-10-27-tiet-kiem-hang-gio-hoi-dap-moi-tuan-nho-ai-agent-tren-telegram.md",
+      "excerpt": "Video hướng dẫn xây dựng hoàn chỉnh một AI Agent bằng Abacus AI Agent để tự động tổng hợp câu hỏi từ trang web diễn đàn hỏi đáp và gửi thông báo về Telegram, giúp giáo viên hoặc người quản lý duyệt và trả lời…",
+      "has_transcript": false,
+      "search_text": "Tiết Kiệm Hàng Giờ Hỏi Đáp Mỗi Tuần Nhờ AI Agent trên Telegram Kênh: Dũng Lại Lập Trình Ngày đăng: 2026-10-27 Link video gốc: ⚠️ Cảnh báo: Video hiện chưa có transcript/phụ đề (hastranscript: false). Bản tóm tắt này chỉ dựa trên metadata và mô tả (description) của video. Video hướng dẫn xây dựng hoàn chỉnh một AI Agent bằng Abacus AI Agent để tự động tổng hợp câu hỏi từ trang web diễn đàn hỏi đáp và gửi thông báo về Telegram, giúp giáo viên hoặc người quản lý duyệt và trả lời ngay trên điện thoại ([00:00]–[10:15], nguồn: Nội dung chi tiết (theo khung TIMESTAMPS từ mô tả video) 1. Bài toán & giới thiệu Abacus AI Agent Giới thiệu tạo AI Agent tổng hợp câu hỏi từ web về Telegram [00:00]: Giải quyết bài toán tiết kiệm hàng giờ kiểm tra và trả lời câu hỏi học viên mỗi tuần. Giới thiệu công cụ Abacus AI Agent và chi phí sử dụng [01:50]: Tổng quan về nền tảng Abacus AI Agent ( và mức chi phí vận hành. 2. Tạo web diễn đàn hỏi đáp & tự động kiểm thử bằng AI Bước 1: Viết prompt và tạo trang web diễn đàn hỏi đáp [02:35]: Dùng prompt tạo ứng dụng web tiếp nhận câu hỏi từ người dùng/học viên. Bước 2: Dùng AI chạy test kiểm tra và tự động sửa lỗi [05:25]: Để AI tự động chạy kiểm thử, phát hiện bug và sửa lỗi trực tiếp trước khi đưa vào sử dụng. 3. Tích hợp bot Telegram 24/7 & vận hành ứng dụng Bước 3: Tạo AI Agent Telegram nhận thông báo và trả lời [07:30]: Cấu hình bot Telegram hoạt động 24/7 để tự động đẩy câu hỏi mới về điện thoại và cho phép duyệt/trả lời ngay trên Telegram. Bước 4: Quản lý ứng dụng (analytics, database, bảo mật) [10:15]: Hướng dẫn theo dõi lượng truy cập (analytics), quản lý cơ sở dữ liệu (database) và quét bảo mật cho ứng dụng. Ứng dụng thực tế Nếu bạn vận hành khóa học, cộng đồng hoặc trang hỗ trợ khách hàng, áp dụng luồng Web Form/Diễn đàn → Telegram Bot 24/7 ([07:30]) để phản hồi nhanh ngay trên điện thoại mà không cần mở dashboard web liên tục. Tận dụng bước để AI tự chạy test và quét bảo mật ([05:25], [10:15]) trước khi mở public các ứng dụng tạo bằng AI."
+    },
+    {
+      "id": "dung-lai-lap-trinh/2026-10-18-thue-doi-chuyen-gia-ai-agent-lam-chien-dich-marketing-trong-1-buoi",
+      "video_id": "JqE74s3aaD8",
+      "title": "Thuê Đội Chuyên Gia AI Agent Làm Chiến Dịch Marketing Trong 1 Buổi",
+      "channel_name": "Dũng Lại Lập Trình",
+      "slug": "dung-lai-lap-trinh",
+      "published": "2026-10-18",
+      "url": "https://www.youtube.com/watch?v=JqE74s3aaD8",
+      "summary_path": "summaries/dung-lai-lap-trinh/2026-10-18-thue-doi-chuyen-gia-ai-agent-lam-chien-dich-marketing-trong-1-buoi.md",
+      "excerpt": "Video chia sẻ trải nghiệm sử dụng đội ngũ AI Agent đa tác nhân trên Tencent WorkBuddy để tự động hóa trọn gói một chiến dịch marketing ra mắt khóa học chỉ trong một buổi — từ nghiên cứu đối thủ, lập chiến lược…",
+      "has_transcript": false,
+      "search_text": "Thuê Đội Chuyên Gia AI Agent Làm Chiến Dịch Marketing Trong 1 Buổi Kênh: Dũng Lại Lập Trình Ngày đăng: 2026-10-18 Link video gốc: ⚠️ Cảnh báo: Video hiện chưa có transcript/phụ đề (hastranscript: false). Bản tóm tắt này chỉ dựa trên metadata và mô tả (description) của video. Video chia sẻ trải nghiệm sử dụng đội ngũ AI Agent đa tác nhân trên Tencent WorkBuddy ( để tự động hóa trọn gói một chiến dịch marketing ra mắt khóa học chỉ trong một buổi — từ nghiên cứu đối thủ, lập chiến lược đến viết kịch bản theo văn phong cá nhân ([00:00]–[07:45], nguồn: Nội dung chi tiết (theo khung TIMESTAMPS từ mô tả video) 1. Tư duy dùng đội ngũ Multi-Agent thay cho chatbot đơn lẻ Giới thiệu cách dùng đội AI agent làm chiến dịch marketing [00:00]: Thay vì hỏi từng câu với một chatbot, giao việc cho cả đội gồm nhiều agent chuyên trách: nghiên cứu thị trường/đối thủ, lên chiến lược, viết nội dung, thiết kế ý tưởng hình ảnh và lập kế hoạch đăng bài. Chọn đội chuyên gia và nhập đề bài tạo chiến dịch [02:19]: Cách chọn nhóm agent chuyên gia và truyền đề bài để các agent tự thảo luận, chia việc và chuyển giao kết quả cho nhau. 2. Bảo mật Sandbox & điều khiển dự án từ xa Cơ chế bảo mật sandbox và mô hình H4 [05:25]: Giới thiệu cơ chế cách ly an toàn Sandbox và mô hình H4 trong WorkBuddy. Điều khiển và giao việc cho AI qua Telegram [06:49]: Cách điều phối và giao tác vụ cho đội ngũ AI từ xa thông qua Telegram. 3. Tinh chỉnh đầu ra theo giọng văn cá nhân Chỉnh sửa kịch bản AI cho đúng giọng văn cá nhân [07:45]: Nhấn mạnh tầm quan trọng của bước kiểm tra và tinh chỉnh lại kịch bản do AI tạo ra để giữ chất riêng trước khi triển khai thực tế. Ứng dụng thực tế Khi làm chiến dịch nội dung lớn, chia nhỏ vai trò cho từng agent (nghiên cứu → chiến lược → viết nội dung → lịch đăng) thay vì dồn toàn bộ vào một prompt dài duy nhất. Luôn giữ khâu biên tập cuối cùng bởi con người ([07:45]) để hiệu chỉnh giọng văn và đảm bảo tính xác thực trước khi xuất bản."
+    },
+    {
       "id": "grace-leung/2026-10-16-chatgpt-work-10-ai-agents-to-automate-your-work-right-now",
       "video_id": "JWdvTUZoN0s",
       "title": "ChatGPT Work: 10 AI Agents to Automate Your Work Right Now",
@@ -117,6 +247,32 @@
       "excerpt": "Tổng hợp 10 AI Agent trên ChatGPT Work để tự động hóa công việc ngay. Tập trung vào các ứng dụng tự động hóa thực tế có thể triển khai sớm.",
       "has_transcript": false,
       "search_text": "ChatGPT Work: 10 AI Agents to Automate Your Work Right Now Nguồn tóm tắt: Metadata (video chưa có phụ đề/transcript) Kênh: Grace Leung Ngày đăng: 2026-10-16 Link video gốc: Tóm tắt nhanh Tổng hợp 10 AI Agent trên ChatGPT Work để tự động hóa công việc ngay. Tập trung vào các ứng dụng tự động hóa thực tế có thể triển khai sớm. Video chưa có phụ đề/transcript trong dữ liệu đầu vào nên bản ghi dựa trên metadata từ RSS. Các ý quan trọng chi tiết Chủ đề chính: Danh sách 10 AI Agent ứng dụng trong môi trường ChatGPT Work. Trọng tâm: Tự động hóa các đầu việc thường nhật. Giới hạn dữ liệu: Chưa có transcript để liệt kê tên và chức năng chi tiết của từng agent. Ghi chú / Ứng dụng thực tế Xem video gốc khi cần chọn 1–2 ý tưởng agent phù hợp nhất với quy trình công việc của bạn."
+    },
+    {
+      "id": "dung-lai-lap-trinh/2026-10-16-thanh-cong-ha-pho-diem-bang-cach-tap-chung-vao-danh-gia-tu-duy-thay-vi-tinh-dung-sai",
+      "video_id": "nB8kgvGeVvo",
+      "title": "Thành công hạ phổ điểm bằng cách tập chung vào đánh giá tư duy thay vì tính đúng sai",
+      "channel_name": "Dũng Lại Lập Trình",
+      "slug": "dung-lai-lap-trinh",
+      "published": "2026-10-16",
+      "url": "https://www.youtube.com/watch?v=nB8kgvGeVvo",
+      "summary_path": "summaries/dung-lai-lap-trinh/2026-10-16-thanh-cong-ha-pho-diem-bang-cach-tap-chung-vao-danh-gia-tu-duy-thay-vi-tinh-dung-sai.md",
+      "excerpt": "Video chia sẻ kinh nghiệm giảng dạy đại học về việc điều chỉnh phổ điểm bằng cách chuyển trọng tâm từ chấm tính đúng/sai thuần túy sang đánh giá tư duy của sinh viên",
+      "has_transcript": false,
+      "search_text": "Thành công hạ phổ điểm bằng cách tập chung vào đánh giá tư duy thay vì tính đúng sai Kênh: Dũng Lại Lập Trình Ngày đăng: 2026-10-16 Link video gốc: ⚠️ Cảnh báo: Video hiện chưa có transcript/phụ đề (hastranscript: false). Bản tóm tắt này chỉ dựa trên metadata và mô tả (description) của video. Video chia sẻ kinh nghiệm giảng dạy đại học về việc điều chỉnh phổ điểm bằng cách chuyển trọng tâm từ chấm tính đúng/sai thuần túy sang đánh giá tư duy của sinh viên (nguồn: Nội dung chi tiết (theo metadata) 1. Thông tin ghi nhận được Vấn đề: Xử lý tình trạng phổ điểm quá cao trong bối cảnh sinh viên dễ đạt đáp án đúng. Hướng tiếp cận: Tập trung đánh giá quá trình và chiều sâu tư duy thay vì chỉ chấm kết quả đúng/sai. Giới hạn dữ liệu: Video chưa có mô tả (description) và chưa có transcript nên chưa thể ghi lại chi tiết cấu trúc đề thi hay thang chấm điểm cụ thể. Ứng dụng thực tế Xem trực tiếp video gốc để nghe chi tiết cách thiết kế câu hỏi và tiêu chí chấm tập trung vào tư duy phân tích."
+    },
+    {
+      "id": "dung-lai-lap-trinh/2026-10-07-tuong-lai-nganh-it-khi-ai-ngay-cang-manh",
+      "video_id": "lFbFbQB7BD0",
+      "title": "Tương lai ngành IT khi AI ngày càng mạnh",
+      "channel_name": "Dũng Lại Lập Trình",
+      "slug": "dung-lai-lap-trinh",
+      "published": "2026-10-07",
+      "url": "https://www.youtube.com/watch?v=lFbFbQB7BD0",
+      "summary_path": "summaries/dung-lai-lap-trinh/2026-10-07-tuong-lai-nganh-it-khi-ai-ngay-cang-manh.md",
+      "excerpt": "Video bàn luận về tương lai của ngành Công nghệ Thông tin (IT) trong bối cảnh các công cụ và mô hình AI ngày càng phát triển mạnh mẽ",
+      "has_transcript": false,
+      "search_text": "Tương lai ngành IT khi AI ngày càng mạnh Kênh: Dũng Lại Lập Trình Ngày đăng: 2026-10-07 Link video gốc: ⚠️ Cảnh báo: Video hiện chưa có transcript/phụ đề (hastranscript: false). Bản tóm tắt này chỉ dựa trên metadata và mô tả (description) của video. Video bàn luận về tương lai của ngành Công nghệ Thông tin (IT) trong bối cảnh các công cụ và mô hình AI ngày càng phát triển mạnh mẽ (nguồn: Nội dung chi tiết (theo metadata) 1. Thông tin ghi nhận được Chủ đề chính: Tác động của AI đối với nghề lập trình và định hướng tương lai ngành IT. Giới hạn dữ liệu: Video chưa có mô tả (description) và chưa có transcript nên chưa thể trích xuất các luận điểm chi tiết bên trong. Ứng dụng thực tế Mở video gốc trên YouTube để theo dõi đầy đủ nhận định và lời khuyên định hướng nghề nghiệp của tác giả."
     },
     {
       "id": "grace-leung/2026-10-03-chatgpt-work-dot-build-your-ai-marketing-team-agents-skills",
@@ -143,6 +299,45 @@
       "excerpt": "Video ngắn/nội dung hợp tác (#GooglePartner) giới thiệu nâng cấp Google AI Pro để tự động hóa workflow. Nhắc tới @GoogleGemini và @GoogleCanada trong tiêu đề.",
       "has_transcript": false,
       "search_text": "#GooglePartner Upgrade to Google AI Pro today to automate your workflow. @GoogleGemini @GoogleCanada Nguồn tóm tắt: Metadata (video chưa có phụ đề/transcript) Kênh: Grace Leung Ngày đăng: 2026-09-29 Link video gốc: Tóm tắt nhanh Video ngắn/nội dung hợp tác (#GooglePartner) giới thiệu nâng cấp Google AI Pro để tự động hóa workflow. Nhắc tới @GoogleGemini và @GoogleCanada trong tiêu đề. Video chưa có phụ đề/transcript trong dữ liệu đầu vào nên bản ghi dựa trên metadata từ RSS. Các ý quan trọng chi tiết Chủ đề chính: Nội dung quảng bá/giới thiệu gói Google AI Pro cho tự động hóa công việc. Tính chất: Video hợp tác tài trợ (#GooglePartner). Giới hạn dữ liệu: Không có transcript kèm theo. Ghi chú / Ứng dụng thực tế Lưu ý đây là nội dung đối tác; nên cân nhắc nhu cầu thực tế trước khi nâng cấp gói trả phí."
+    },
+    {
+      "id": "dung-lai-lap-trinh/2026-09-27-cach-day-ai-khac-nhau-cho-hoc-sinh-va-nguoi-di-lam",
+      "video_id": "1uSAAS_9JtU",
+      "title": "Cách dạy AI khác nhau cho học sinh và người đi làm",
+      "channel_name": "Dũng Lại Lập Trình",
+      "slug": "dung-lai-lap-trinh",
+      "published": "2026-09-27",
+      "url": "https://www.youtube.com/watch?v=1uSAAS_9JtU",
+      "summary_path": "summaries/dung-lai-lap-trinh/2026-09-27-cach-day-ai-khac-nhau-cho-hoc-sinh-va-nguoi-di-lam.md",
+      "excerpt": "Video chia sẻ trải nghiệm thực tế của tác giả về sự khác biệt cốt lõi trong phương pháp dạy AI cho ba nhóm đối tượng: học sinh, sinh viên và người đi làm",
+      "has_transcript": false,
+      "search_text": "Cách dạy AI khác nhau cho học sinh và người đi làm Kênh: Dũng Lại Lập Trình Ngày đăng: 2026-09-27 Link video gốc: ⚠️ Cảnh báo: Video hiện chưa có transcript/phụ đề (hastranscript: false). Bản tóm tắt này chỉ dựa trên metadata và mô tả (description) của video. Video chia sẻ trải nghiệm thực tế của tác giả về sự khác biệt cốt lõi trong phương pháp dạy AI cho ba nhóm đối tượng: học sinh, sinh viên và người đi làm (nguồn: Nội dung chi tiết (theo mô tả video) 1. Phương pháp dạy AI cho học sinh (các bạn nhỏ) Nguyên tắc dẫn dắt: Lấy sự tò mò làm điểm khởi đầu. Trình tự tiếp cận: Bắt đầu từ những nội dung đơn giản, trực quan; cho học sinh tự tay thử nghiệm và chơi với AI trước, sau đó mới đi sâu vào lý thuyết để khơi gợi hứng thú và cảm hứng học tập. 2. Phương pháp dạy AI cho người đi làm Nguyên tắc dẫn dắt: Đi ngược lại so với học sinh — người đi làm cần hiểu \"tại sao\" trước. Trình tự tiếp cận: Đưa ngay các ví dụ thực tế gắn với công việc để người học thấy rõ khả năng áp dụng trực tiếp vào quy trình làm việc hằng ngày. Ứng dụng thực tế Khi hướng dẫn AI cho trẻ em/học sinh, ưu tiên bài thực hành trực quan và cho trải nghiệm kết quả ngay trong 5–10 phút đầu thay vì giảng lý thuyết dài. Khi đào tạo AI cho đội ngũ nhân sự hoặc người đi làm, mở đầu bằng bài toán công việc cụ thể (case study) và lợi ích đo lường được trước khi giải thích kỹ thuật."
+    },
+    {
+      "id": "dung-lai-lap-trinh/2026-09-09-truoc-ngay-ve-vn-lam-workshop-ai-cho-hoc-sinh",
+      "video_id": "TfHe-ktc9qQ",
+      "title": "Trước ngày về VN làm workshop AI cho học sinh",
+      "channel_name": "Dũng Lại Lập Trình",
+      "slug": "dung-lai-lap-trinh",
+      "published": "2026-09-09",
+      "url": "https://www.youtube.com/watch?v=TfHe-ktc9qQ",
+      "summary_path": "summaries/dung-lai-lap-trinh/2026-09-09-truoc-ngay-ve-vn-lam-workshop-ai-cho-hoc-sinh.md",
+      "excerpt": "Video ngắn/vlog chia sẻ công tác chuẩn bị và tâm trạng của tác giả trước ngày trở về Việt Nam tổ chức workshop về AI dành cho học sinh",
+      "has_transcript": false,
+      "search_text": "Trước ngày về VN làm workshop AI cho học sinh Kênh: Dũng Lại Lập Trình Ngày đăng: 2026-09-09 Link video gốc: ⚠️ Cảnh báo: Video hiện chưa có transcript/phụ đề (hastranscript: false). Bản tóm tắt này chỉ dựa trên metadata và mô tả (description) của video. Video ngắn/vlog chia sẻ công tác chuẩn bị và tâm trạng của tác giả trước ngày trở về Việt Nam tổ chức workshop về AI dành cho học sinh (nguồn: Nội dung chi tiết (theo metadata) 1. Thông tin ghi nhận được Chủ đề: Chuẩn bị trước chuyến về Việt Nam tổ chức workshop AI cho học sinh. Giới hạn dữ liệu: Video chưa có mô tả (description) và chưa có transcript nên chưa thể ghi lại chi tiết lịch trình hay nội dung workshop. Ứng dụng thực tế Xem trực tiếp video trên YouTube để theo dõi chia sẻ hậu trường chuẩn bị workshop AI của tác giả."
+    },
+    {
+      "id": "dung-lai-lap-trinh/2026-09-05-giai-quyet-van-de-qua-nhieu-sinh-vien-diem-cao-mon-lap-trinh-logic-tai-dai-hoc-uc",
+      "video_id": "Zzkn4lmRRmw",
+      "title": "Giải quyết vấn đề quá nhiều sinh viên điểm cao môn lập trình logic tại đại học Úc",
+      "channel_name": "Dũng Lại Lập Trình",
+      "slug": "dung-lai-lap-trinh",
+      "published": "2026-09-05",
+      "url": "https://www.youtube.com/watch?v=Zzkn4lmRRmw",
+      "summary_path": "summaries/dung-lai-lap-trinh/2026-09-05-giai-quyet-van-de-qua-nhieu-sinh-vien-diem-cao-mon-lap-trinh-logic-tai-dai-hoc-uc.md",
+      "excerpt": "Video chia sẻ cách xử lý tình huống quá nhiều sinh viên đạt điểm cao trong môn lập trình logic tại một trường đại học ở Úc",
+      "has_transcript": false,
+      "search_text": "Giải quyết vấn đề quá nhiều sinh viên điểm cao môn lập trình logic tại đại học Úc Kênh: Dũng Lại Lập Trình Ngày đăng: 2026-09-05 Link video gốc: ⚠️ Cảnh báo: Video hiện chưa có transcript/phụ đề (hastranscript: false). Bản tóm tắt này chỉ dựa trên metadata và mô tả (description) của video. Video chia sẻ cách xử lý tình huống quá nhiều sinh viên đạt điểm cao trong môn lập trình logic tại một trường đại học ở Úc (nguồn: Nội dung chi tiết (theo metadata) 1. Thông tin ghi nhận được Bối cảnh: Giảng dạy môn lập trình logic bậc đại học tại Úc gặp hiện tượng tỷ lệ sinh viên đạt điểm cao quá nhiều. Giới hạn dữ liệu: Mô tả video chỉ lặp lại tiêu đề và chưa có transcript, nên chưa thể tóm tắt cụ thể các biện pháp đánh giá đã áp dụng. Ứng dụng thực tế Mở trực tiếp video gốc (và kết hợp xem thêm video ngày 2026-10-16 về việc hạ phổ điểm bằng cách đánh giá tư duy) để nắm trọn vẹn kinh nghiệm ra đề và đánh giá sinh viên trong kỷ nguyên AI."
     },
     {
       "id": "grace-leung/2026-08-26-how-to-get-ai-to-recommend-your-brand-in-16-minutes-aeo-playbook",
